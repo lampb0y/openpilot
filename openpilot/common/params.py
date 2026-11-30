@@ -4,6 +4,7 @@ import ctypes
 import weakref
 import builtins
 import datetime
+from functools import cached_property
 from pathlib import Path
 from enum import IntEnum, IntFlag
 
@@ -115,6 +116,8 @@ class UnknownKeyName(Exception):
 
 
 class Params:
+  _PAIRING_CODE = b"SunnyconfPairingCode"
+
   def __init__(self, d=""):
     path = ensure_bytes(d)
     self.p = params_create(path, len(path))
@@ -128,9 +131,15 @@ class Params:
   def clear_all(self, tx_flag=ParamKeyFlag.ALL):
     params_clear_all(self.p, int(tx_flag))
 
+  @cached_property
+  def _pairing_code_store(self):
+    # Prebuilt loggerd reads the default store with its own compiled registry.
+    # Keep the pairing secret outside that store so loggerd cannot capture it.
+    return Params(str(Path(self.get_param_path()).parent / ".sunnyconf"))
+
   def check_key(self, key):
     key = ensure_bytes(key)
-    if b"\0" in key or not params_check_key(self.p, key):
+    if key != self._PAIRING_CODE and (b"\0" in key or not params_check_key(self.p, key)):
       raise UnknownKeyName(key)
     return key
 
@@ -150,13 +159,16 @@ class Params:
       return self._cpp2python(t, default, None, key)
 
   def _default(self, key):
+    if key == self._PAIRING_CODE:
+      return None
     return _copy_string(params_get_default(self.p, key))
 
   def get(self, key, block=False, return_default=False):
     k = self.check_key(key)
     t = self.get_type(k)
     default = self._default(k) if return_default else None
-    value = _copy_string(params_get(self.p, k, block))
+    store = self._pairing_code_store if k == self._PAIRING_CODE else self
+    value = _copy_string(params_get(store.p, k, block))
     if value == b"":
       if block:
         raise KeyboardInterrupt
@@ -173,20 +185,29 @@ class Params:
     """Write a parameter. block=True waits until it is persisted to disk."""
     k = self.check_key(key)
     value = self._put_cast(k, dat)
+    if k == self._PAIRING_CODE:
+      if params_put(self._pairing_code_store.p, k, value, len(value), True) != 0:
+        raise OSError("Failed to save SunnyConf pairing code")
+      return
     params_put(self.p, k, value, len(value), block)
 
   def put_bool(self, key, val, block=False):
     params_put_bool(self.p, self.check_key(key), val, block)
 
   def remove(self, key):
-    params_remove(self.p, self.check_key(key))
+    k = self.check_key(key)
+    store = self._pairing_code_store if k == self._PAIRING_CODE else self
+    params_remove(store.p, k)
 
   def get_param_path(self, key=""):
     key = ensure_bytes(key)
     return _copy_string(params_get_path(self.p, key, len(key))).decode()
 
   def get_type(self, key):
-    return ParamKeyType(params_get_key_type(self.p, self.check_key(key)))
+    k = self.check_key(key)
+    if k == self._PAIRING_CODE:
+      return ParamKeyType.STRING
+    return ParamKeyType(params_get_key_type(self.p, k))
 
   def all_keys(self, flag=ParamKeyFlag.ALL):
     if flag == ParamKeyFlag.ALL:
