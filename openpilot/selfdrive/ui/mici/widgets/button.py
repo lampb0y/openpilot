@@ -7,6 +7,7 @@ from openpilot.system.ui.widgets import Widget
 from openpilot.system.ui.widgets.label import UnifiedLabel
 from openpilot.system.ui.widgets.scroller import DO_ZOOM
 from openpilot.system.ui.lib.application import gui_app, FontWeight, MousePos, TextAlignment, TextAlignmentVertical
+from openpilot.system.ui.lib.multilang import tr
 from openpilot.common.filter_simple import BounceFilter
 
 if TYPE_CHECKING:
@@ -332,6 +333,10 @@ class BigMultiToggle(BigToggle):
     self._select_callback = select_callback
 
     self.set_value(self._options[0])
+
+  def set_value(self, value: str):
+    super().set_value(value)
+    self._sub_label.set_text(tr(value))
 
   def _handle_mouse_release(self, mouse_pos: MousePos):
     super()._handle_mouse_release(mouse_pos)
