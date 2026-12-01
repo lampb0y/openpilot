@@ -2,48 +2,235 @@ msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
-#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
-msgid "Search"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is complete."
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
-msgid "Enter search query"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is {}% complete."
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Pair your GitHub account"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Your device is pointed {:.1f}° {} and {:.1f}° {}."
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Early Access: Become a sunnypilot Sponsor"
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "%1"
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Scan the QR code to login to your GitHub account"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "--"
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Follow the prompts to complete the pairing process"
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "1 year of drive storage"
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "1. sunnypilot is a driver assistance system."
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "If sponsorship status was not updated, please contact a moderator on the community forum at https://community.sunnypilot.ai"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "2. You must pay attention at all times."
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Scan the QR code to visit sunnyhaibin's GitHub Sponsors page"
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "24/7 LTE connectivity"
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Choose your sponsorship tier and confirm your support"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "2G"
 msgstr ""
 
-#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
-msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "3. You must be ready to take over at any time."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "3G"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "4. You are fully responsible for driving the car."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "5G"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "<b>Unsupported branch detected</b> - The current version of <b><u>%1</u></b> branch is no longer supported on the comma three. Please go to <b>[Device > Software]</b> and install a supported branch with <b><u>-tici</u></b> in the branch name for the comma three."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "<b>WARNING: sunnypilot longitudinal control is in alpha for this car and may disable Automatic Emergency Braking (AEB).</b><br><br>On this car, sunnypilot defaults to the car's built-in ACC instead of sunnypilot's longitudinal control. Enable this to switch to sunnypilot longitudinal control. Enabling Experimental mode is recommended when enabling sunnypilot longitudinal control alpha. Changing this setting will restart sunnypilot if the car is powered on."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is complete."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is {}% complete."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "A driver assistance system is not a self-driving car."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "A green border will appear around the screen whenever openpilot is engaged."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "ACTIVE"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "ADB (Android Debug Bridge) allows connecting to your device over USB or over the network. See https://docs.comma.ai/how-to/connect-to-comma for more info."
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "ADD"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "APN Setting"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Access the device remotely using your SSH keys."
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Acknowledge Excessive Actuation"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "Adds a gentle nudge toward lane center on top of the model's own steering, stronger when lane lines are clear. Yields around obstacles. Not available with the Default model."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Adjust the Max Speed"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Advanced"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Aggressive"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Agree"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Allow cellular data roaming."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Alongside this path, lane lines are displayed in white and road edges are displayed in red."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Always-On Driver Monitoring"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to power off?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reboot?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reset calibration?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Are you sure you want to uninstall?"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Automatic Lane Centering is OFF"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Avoid construction barriers, cones, or pedestrians."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/system/ui/widgets/network.py
+msgid "Back"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Be ready to take over at any time"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Become a comma prime member at connect.comma.ai"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Before we continue, please confirm the following:"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Begin Training"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Bookmark connect.comma.ai to your home screen to use it like an app"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Both steering and distance to the lead car will be managed by openpilot until the brake pedal is pressed to disengage."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "CHANGE"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "CHECK"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+#: openpilot/system/ui/widgets/network.py
+msgid "CONNECT"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "CONNECTING..."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibrating"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibrating: {progress:.0f}%"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibration Incomplete"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibration Invalid"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibration Invalid: Remount Device & Recalibrate"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Calibration in Progress"
 msgstr ""
 
 #: openpilot/system/ui/widgets/confirm_dialog.py
@@ -53,22 +240,283 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Car Detected in Blindspot"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Car in Blindspot"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Car not recognized. sunnypilot was unable to identify your car. It's either unsupported or its ECUs are not recognized. Please select your vehicle manually at https://www.sunnylink.ai/. Need help? Visit https://community.sunnypilot.ai/"
+msgstr ""
+
 #: openpilot/system/ui/widgets/network.py
-msgid "Advanced"
+msgid "Cellular Metered"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Change Language"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Change lanes with driver assistance."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Changing Lanes"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Changing this setting will restart sunnypilot if the car is powered on."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut USB link is slow. Check the USB cable. The current speed is %1."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut detected! Switch to the %1 branch to use chestnut-class models."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut model error. Restart the car to retry."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut not detected. Check USB and 12V connections, then restart the car."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut overheated. Ensure good airflow."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Chestnut update failed. Check the USB cable."
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Choose your sponsorship tier and confirm your support"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Click \"add new device\" and scan the QR code on the right"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Close"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Confirm Lane Change"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Congratulations! You have completed openpilot training."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "Connect it to a good USB-C adapter and Wi-Fi."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Connect to the internet. sunnypilot won't automatically start until it connects to the internet to check for updates."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Control the car with a joystick for debugging."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Current Version"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "DISENGAGE IMMEDIATELY"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "DOWNLOAD"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline, uninstall sunnypilot"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Determine a path to drive."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Developer"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Device"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Device Remount Detected: Recalibrating"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Device mount changed. sunnypilot detected a change in the device's mounting position. Ensure the device is fully seated in the mount and the mount is firmly secured to the windshield."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Device must be registered with the comma.ai backend to pair."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Device not registered. This device failed to register with comma.ai, so it won't connect or upload to comma.ai servers and receives no support. If you purchased it at comma.ai/shop, open a ticket at comma.ai/support."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Device overheated. The system is cooling down before starting. Current internal component temperature: %1."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Disengage on Accelerator Pedal"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Disengage openpilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Power Off"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reboot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reset Calibration"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Disengage to {action}"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Display speed in km/h instead of mph."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Distracted Driving"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Dongle ID"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Download"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Drive Above {speed}"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Drive to Calibrate"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Driver Camera"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Driver Distracted"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Driver Monitoring"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Driver Unresponsive"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Driving Personality"
+msgstr ""
+
 #: openpilot/system/ui/widgets/network.py
-msgid "Back"
+msgid "EDIT"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ERROR"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ETH"
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Early Access: Become a sunnypilot Sponsor"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable ADB"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable Lane Departure Warnings"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enable Roaming"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable SSH"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enable Tethering"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable driver monitoring even when sunnypilot is not engaged."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid ""
+"Enable to use sunnypilot driver assistance.\n"
+"Disable to use your car's stock driver assistance."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Enabling this will switch to openpilot longitudinal control."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Engage openpilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Ensure you're connected to the internet and try again."
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
 msgid "Enter APN"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "leave blank for automatic configuration"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
@@ -80,174 +528,47 @@ msgid "Enter new tethering password"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
-msgid "Enable Tethering"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "EDIT"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Tethering Password"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Enable Roaming"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Cellular Metered"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "APN Setting"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Wi-Fi Network Metered"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
 msgid "Enter password"
 msgstr ""
 
-#: openpilot/system/ui/widgets/network.py
-msgid "Scanning Wi-Fi networks..."
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "CONNECTING..."
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Forget"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Prevent large data uploads when on a metered cellular connection"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "default"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "metered"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "unmetered"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Prevent large data uploads when on a metered Wi-Fi connection"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "IP Address"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Hidden Network"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-#: openpilot/system/ui/widgets/network.py
-msgid "CONNECT"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Wrong password"
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "FORGETTING..."
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "for \"{}\""
-msgstr ""
-
-#: openpilot/system/ui/widgets/network.py
-msgid "Forget Wi-Fi Network \"{}\"?"
-msgstr ""
-
-#: openpilot/system/ui/widgets/list_view.py
-msgid "Error"
-msgstr ""
-
-#: openpilot/system/ui/widgets/confirm_dialog.py
-#: openpilot/system/ui/widgets/html_render.py
-msgid "OK"
-msgstr ""
-
-#: openpilot/system/ui/widgets/option_dialog.py
-msgid "Select"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/ssh_key.py
-msgid "LOADING"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/ssh_key.py
-msgid "ADD"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/ssh_key.py
-msgid "REMOVE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/ssh_key.py
-msgid "Request timed out"
+#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Enter search query"
 msgstr ""
 
 #: openpilot/selfdrive/ui/widgets/ssh_key.py
 msgid "Enter your GitHub username"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/ssh_key.py
-msgid "No SSH keys found for user '{}'"
+#: openpilot/system/ui/widgets/list_view.py
+msgid "Error"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
-msgid "Close"
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Excessive %1 actuation. This was detected on your last drive. Please visit https://community.sunnypilot.ai/ and share your device's Dongle ID for troubleshooting."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
-msgid "Snooze Update"
+#: openpilot/system/ui/widgets/network.py
+msgid "FORGETTING..."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
-msgid "Acknowledge Excessive Actuation"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
-msgid "Reboot and Update"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
-msgid "No release notes available."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-#: openpilot/selfdrive/ui/widgets/setup.py
-msgid "Pair your device with comma connect (connect.comma.ai) and claim your comma prime offer."
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/setup.py
-msgid "Maximize your training data uploads to improve openpilot's driving models."
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Failed to get available branches. Ensure you're connected to the internet and try again."
 msgstr ""
 
 #: openpilot/selfdrive/ui/widgets/setup.py
 msgid "Finish Setup"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/setup.py
-msgid "Pair device"
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Finish Training"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/setup.py
-msgid "Open"
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Finish setup. Pair your device with comma connect to view recent drives and bookmarked routes."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Firehose"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/firehose.py
@@ -255,183 +576,70 @@ msgstr ""
 msgid "Firehose Mode"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/setup.py
-msgid "Please connect to Wi-Fi to complete initial pairing"
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "Firehose Mode can also work while you're driving if connected to a hotspot or unlimited SIM card."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "Upgrade Now"
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "Firehose Mode maximizes your training data uploads to improve openpilot."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "PRIME FEATURES:"
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Follow the prompts to complete the pairing process"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "Remote access"
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid ""
+"For maximum effectiveness, bring your device inside and connect to a good USB-C adapter and Wi-Fi weekly.\n"
+"\n"
+"Firehose Mode can also work while you're driving if connected to a hotspot or unlimited SIM card.\n"
+"\n"
+"\n"
+"Frequently Asked Questions\n"
+"\n"
+"Does it matter how or where I drive? Nope, just drive as you normally would.\n"
+"\n"
+"Do all of my segments get pulled in Firehose Mode? No, we selectively pull a subset of your segments.\n"
+"\n"
+"What's a good USB-C adapter? Any fast phone or laptop charger should be fine.\n"
+"\n"
+"Does it matter which software I run? Yes, only upstream openpilot (and particular forks) are able to be used for training."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "24/7 LTE connectivity"
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "For maximum effectiveness, bring your device inside weekly."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "1 year of drive storage"
+#: openpilot/system/ui/widgets/network.py
+msgid "Forget"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "Remote snapshots"
+#: openpilot/system/ui/widgets/network.py
+msgid "Forget Wi-Fi Network \"{}\"?"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "✓ SUBSCRIBED"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "comma prime"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/prime.py
-msgid "Become a comma prime member at connect.comma.ai"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
-msgid "Pair your device to your comma account"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "GOOD"
 msgstr ""
 
 #: openpilot/selfdrive/ui/widgets/pairing_dialog.py
 msgid "Go to https://connect.comma.ai on your phone"
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
-msgid "Click \"add new device\" and scan the QR code on the right"
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Grant SSH access to all public keys in your GitHub settings. Only enter your own username."
 msgstr ""
 
-#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
-msgid "Bookmark connect.comma.ai to your home screen to use it like an app"
-msgstr ""
-
-#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
-msgid "QR Code Error"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "HIGH"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-#: openpilot/selfdrive/ui/onroad/hud_renderer.py
-msgid "MAX"
+msgid "Help improve driver monitoring by including your driving data in the training data set."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-#: openpilot/selfdrive/ui/onroad/hud_renderer.py
-msgid "mph"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Pay Attention"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Driver Distracted"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Welcome to openpilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Let's review the functionality and limitations of openpilot before getting started."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Improve Driver Monitoring"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Congratulations! You have completed openpilot training."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Begin Training"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "No"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Yes"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "This guide can be replayed at any time from the device settings."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "To read more about openpilot, visit github.com/commaai/openpilot and join the community at discord.comma.ai."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Restart"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Finish Training"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "What is openpilot?"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Before we continue, please confirm the following:"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "The Driving Path"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the driving path to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "The Lead Car Indicator"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "How to engage and control openpilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Engage openpilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap “SET” in the image to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Driver Monitoring"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the driver to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Distracted Driving"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the alert to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Adjust the Max Speed"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the max speed to continue"
+#: openpilot/system/ui/widgets/network.py
+msgid "Hidden Network"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
@@ -439,55 +647,11 @@ msgid "How to change lanes with openpilot"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Perform Lane Change"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the steering wheel to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "How to disengage openpilot"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Limited Features"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Disengage openpilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the brake pedal to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Let's review. openpilot can:"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot cannot:"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Help improve driver monitoring by including your driving data in the training data set."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Your preference can be changed at any time in Settings. Would you like to share your data?"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot is an advanced driver assistance system."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "I will keep my eyes on the road."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "I will be ready to take over at any time."
+msgid "How to engage and control openpilot"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
@@ -495,35 +659,129 @@ msgid "I will be ready to take over at any time!"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot uses the road-facing camera to plan the best path to drive."
+msgid "I will be ready to take over at any time."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Alongside this path, lane lines are displayed in white and road edges are displayed in red."
+msgid "I will keep my eyes on the road."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "INACTIVE: connect to an unmetered network"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "INSTALL"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "IP Address"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "If it does not have a clear view of the driver, unplug and remount before continuing."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Press + or - on your cruise control inputs to adjust the max speed shown in the upper left corner."
+msgid "If no triangle is present, your car may be using its stock ACC system, and some openpilot features may not be available."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "This is only a maximum, not a set speed. openpilot may drive slower for curves, the road scene, red lights, and stop signs."
+msgid "If openpilot senses that your eyes aren't on the road, the system will go through a series of alerts and actions."
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "If sponsorship status was not updated, please contact a moderator on the community forum at https://community.sunnypilot.ai"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "When you encounter a potentially unsafe situation or need to exit a highway, disengage openpilot by pressing the brake pedal."
+msgid "If the problem persists, the system will begin decelerating the vehicle."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If you are distracted, openpilot will show alerts of increasing severity, and you will be locked out from engaging."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If you are traveling above 20 mph (32 km/h), openpilot can perform a lane change."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Improve Driver Monitoring"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "In aggressive mode, sunnypilot will follow lead cars closer and more confidently accelerate towards the max speed. Relaxed lets the driving model decide your speed, regardless of max speed. Relaxed is recommended. On supported cars, you can cycle through these personalities with your steering wheel distance button."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Initial Max Speed"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Install Update"
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Joystick Debug Mode"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid "KPH"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Keep in mind that it is not capable of checking if a lane change is safe. This is your job."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Keep in mind that openpilot will not recognize certain scenarios including construction zones, close cut-ins, or pedestrians."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "You must stay alert and be ready to retake control of the vehicle at all times."
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "LOADING"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "LTE"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Lane Change Unavailable: Road Edge"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Lateral Maneuver Mode"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Determine a path to drive."
+msgid "Let's review the functionality and limitations of openpilot before getting started."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Let's review. openpilot can:"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Limited Features"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Longitudinal Maneuver Mode"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/selfdrive/ui/mici/onroad/hud_renderer.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "MAX"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid "MPH"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
@@ -534,302 +792,226 @@ msgstr ""
 msgid "Maintain a safe distance from a lead car."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Change lanes with driver assistance."
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Manual Speed Control Required"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Stay engaged while the driver is distracted."
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Manual Steering Required"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "See other cars during a lane change."
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid ""
+"Max speed when engaging openpilot.\n"
+"If you are already driving faster, your current speed is used.\n"
+"Resume restores the previous max speed."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Avoid construction barriers, cones, or pedestrians."
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Max speed when engaging openpilot. If you are already driving faster, your current speed is used. Resume restores the previous max speed. Changes apply the next time you engage."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "React to unsafe situations like close vehicle cut-ins or road hazards."
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Maximize your training data uploads to improve openpilot's driving models."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "A driver assistance system is not a self-driving car."
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Metered prevents large uploads on this Wi-Fi connection. Default uses the network's detected setting."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "This means openpilot is designed to work with you, not without you."
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "Monitor the driver even when sunnypilot is not engaged."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Your attention is required at all times to drive with openpilot."
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "More data means bigger models, which means better driving."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "The lead car indicator is displayed as a triangle under the lead car."
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Mount the device within 4° left or right and 5° up or 9° down. openpilot calibrates continuously; resetting is rarely needed. Resetting clears learned calibration."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot can detect 2 cars simultaneously. The second triangle will appear when a cut-in is detected."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "If no triangle is present, your car may be using its stock ACC system, and some openpilot features may not be available."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot is controlled using your car's cruise control inputs."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "These are usually located on the steering wheel or on a control lever near the steering column."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "When you are ready to engage openpilot at a comfortable speed, engage the cruise control system and press “SET” to begin."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "A green border will appear around the screen whenever openpilot is engaged."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "openpilot monitors your awareness through the device's driver-facing camera."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "If openpilot senses that your eyes aren't on the road, the system will go through a series of alerts and actions."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "You must pay attention at all times."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "If you are distracted, openpilot will show alerts of increasing severity, and you will be locked out from engaging."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "If the problem persists, the system will begin decelerating the vehicle."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "If you are traveling above 20 mph (32 km/h), openpilot can perform a lane change."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Keep in mind that it is not capable of checking if a lane change is safe. This is your job."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Once initiated, openpilot will change lanes regardless if another vehicle is present."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "With openpilot engaged, turn on your signal and check your surroundings."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "When it's safe, gently nudge the steering wheel towards your desired lane."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "The sequence of turn signal and wheel nudge will prompt openpilot to change lanes."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "While openpilot is engaged, you may keep your hands on the wheel to override steering controls."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Both steering and distance to the lead car will be managed by openpilot until the brake pedal is pressed to disengage."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/training_guide.py
-msgid "Tap the lead car indicator"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/home.py
-msgid "UPDATE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/home.py
-msgid "{} ALERT"
-msgid_plural "{} ALERTS"
-msgstr[0] ""
-msgstr[1] ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "--"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "Wi-Fi"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "ETH"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "2G"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "3G"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "LTE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "5G"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "TEMP"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "GOOD"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "VEHICLE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "ONLINE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "OFFLINE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "Unknown"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "HIGH"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "N/A"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/sidebar.py
 msgid "NO"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "PANDA"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/sidebar.py
-msgid "ERROR"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Welcome to sunnypilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "You must accept the Terms of Service to use sunnypilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Decline"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Agree"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "You must accept the Terms of Service in order to use sunnypilot."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/onboarding.py
-msgid "Decline, uninstall sunnypilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/settings.py
-msgid "Device"
-msgstr ""
-
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Network"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/settings.py
-msgid "Toggles"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Next, we'll check if comma four can detect the driver properly."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/settings.py
-msgid "Software"
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "No"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/settings.py
-msgid "Firehose"
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "No SSH keys found for user '{}'"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/settings.py
-msgid "Developer"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "No models are available for this hardware yet. Connect to the internet and refresh the model list."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Preview the driver facing camera to ensure that driver monitoring has good visibility. (vehicle must be off)"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "No models available"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "sunnypilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "No release notes available."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Review the rules, features, and limitations of sunnypilot"
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Not set"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Select a language"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "OFFLINE"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Are you sure you want to reset calibration?"
+#: openpilot/system/ui/widgets/confirm_dialog.py
+#: openpilot/system/ui/widgets/html_render.py
+msgid "OK"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Reset"
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ONLINE"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "<br><br>Steering lag calibration is complete."
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "On this car, openpilot defaults to the stock system's built-in ACC."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Are you sure you want to reboot?"
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Once initiated, openpilot will change lanes regardless if another vehicle is present."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Reboot"
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Open"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Are you sure you want to power off?"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Power Off"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Pair Device"
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid ""
+"OpenStreetMap database is out of date. New maps must be downloaded if you wish to continue using OpenStreetMap data for Enhanced Speed Control and road name display.\n"
+"\n"
+"%1"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "PAIR"
 msgstr ""
 
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "PANDA"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Reset Calibration"
+msgid "PREVIEW"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "PRIME FEATURES:"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Pair Device"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair device"
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Pair your GitHub account"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Pair your device to your comma account"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair your device with comma connect (connect.comma.ai) and claim your comma prime offer."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Pay Attention"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Pay Attention to Engage"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Perform Lane Change"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Please connect to Wi-Fi to complete initial pairing"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Please connect to Wi-Fi to complete initial pairing."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Please connect to Wi-Fi to fetch your key."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Poor driver visibility. Ensure the device has a clear view of the driver, which can be checked in the device settings. Extreme lighting conditions or unconventional mounting positions may also trigger this alert."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Power Off"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Press + or - on your cruise control inputs to adjust the max speed shown in the upper left corner."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Resume"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Resume to Exit Standstill"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered Wi-Fi connection"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered cellular connection"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Prevent large uploads over the cellular connection."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Preview the cabin camera to check driver monitoring visibility. The vehicle must be off."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Preview the driver facing camera to ensure that driver monitoring has good visibility. (vehicle must be off)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "QR Code Error"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "REMOVE"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
@@ -837,176 +1019,35 @@ msgid "RESET"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Dongle ID"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Serial"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Driver Camera"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "PREVIEW"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Review Training Guide"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "REVIEW"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Regulatory"
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "React to unsafe situations like close vehicle cut-ins or road hazards."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "VIEW"
+msgid "Reboot"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Change Language"
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Reboot Device"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "CHANGE"
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Reboot and Update"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Disengage to Reset Calibration"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "<br><br>Steering lag calibration is {}% complete."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Disengage to Reboot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "Disengage to Power Off"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "N/A"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid " Steering torque response calibration is complete."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid " Your device is pointed {:.1f}° {} and {:.1f}° {}."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "down"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "up"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "left"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid "right"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/device.py
-msgid " Steering torque response calibration is {}% complete."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
-#: openpilot/selfdrive/ui/onroad/hud_renderer.py
-msgid "km/h"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Enable ADB"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Enable SSH"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "SSH Keys"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Joystick Debug Mode"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Longitudinal Maneuver Mode"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Lateral Maneuver Mode"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "sunnypilot Longitudinal Control (Alpha)"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "UI Debug Mode"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/developer.py
-msgid "Enable"
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Recalibrating: {progress:.0f}%"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "When enabled, pressing the accelerator pedal will disengage sunnypilot."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Enable driver monitoring even when sunnypilot is not engaged."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Upload data from the driver facing camera and help improve the driver monitoring algorithm."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Display speed in km/h instead of mph."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Record and store microphone audio while driving. The audio will be included in the dashcam video in comma connect."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Driving Personality"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Changing this setting will restart sunnypilot if the car is powered on."
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Enable sunnypilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Disengage on Accelerator Pedal"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Enable Lane Departure Warnings"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Always-On Driver Monitoring"
+msgid "Receive alerts to steer back into the lane when your vehicle drifts over a detected lane line without a turn signal activated while driving over 31 mph (50 km/h)."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
@@ -1018,157 +1059,767 @@ msgid "Record and Upload Microphone Audio"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Use Metric System"
+msgid "Record and store microphone audio while driving. The audio will be included in the dashcam video in comma connect."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Initial Max Speed"
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"Record microphone audio while driving.\n"
+"Audio is included in dashcam videos in sunnylink."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Aggressive"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/toggles.py
-msgid "Standard"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Regulatory"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Relaxed"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "checking..."
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote access"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "downloading..."
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote snapshots"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "finalizing update..."
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Remount Detected: Recalibrating"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "never"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Remount if your face is blocked, or driver monitoring has difficulty tracking your face."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "now"
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Remove openpilot from this device."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "CHECK"
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Request timed out"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Are you sure you want to uninstall?"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Uninstall"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset Calibration"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Select a branch"
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Restart"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "{} minute ago"
-msgid_plural "{} minutes ago"
-msgstr[0] ""
-msgstr[1] ""
-
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "{} hour ago"
-msgid_plural "{} hours ago"
-msgstr[0] ""
-msgstr[1] ""
-
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "{} day ago"
-msgid_plural "{} days ago"
-msgstr[0] ""
-msgstr[1] ""
-
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Updates are only downloaded while the car is off."
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Resume Driving Manually"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Current Version"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review Training Guide"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Download"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review the rules, features, and limitations of sunnypilot"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Install Update"
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Run lateral maneuvers for testing steering control."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "INSTALL"
-msgstr ""
-
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "Target Branch"
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Run longitudinal maneuvers for testing gas and brake control."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "SELECT"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "failed to check for update"
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "SSH Keys"
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to login to your GitHub account"
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to visit sunnyhaibin's GitHub Sponsors page"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Scanning Wi-Fi networks..."
+msgstr ""
+
+#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Search"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "See other cars during a lane change."
+msgstr ""
+
+#: openpilot/system/ui/widgets/option_dialog.py
+msgid "Select"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "UNINSTALL"
+msgid "Select a branch"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "update available"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Select a language"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "DOWNLOAD"
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Select the software branch to download on the next update check."
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "up to date, last checked never"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Serial"
 msgstr ""
 
-#: openpilot/selfdrive/ui/layouts/settings/software.py
-msgid "up to date, last checked {}"
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Set"
 msgstr ""
 
-#: openpilot/selfdrive/ui/onroad/alert_renderer.py
-msgid "sunnypilot Unavailable"
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Set the access point name required by your cellular carrier. Leave blank for automatic configuration."
 msgstr ""
 
-#: openpilot/selfdrive/ui/onroad/alert_renderer.py
-msgid "Waiting to start"
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Share the device's internet connection through a Wi-Fi hotspot."
 msgstr ""
 
-#: openpilot/selfdrive/ui/onroad/alert_renderer.py
-msgid "TAKE CONTROL IMMEDIATELY"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Sharing your data with comma helps improve openpilot and sunnypilot for everyone."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Show touch locations and the UI frame rate."
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Smart/Adaptive Cruise Control: OFF"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Snooze Update"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Software"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Standard"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid ""
+"Standard is recommended.\n"
+"Aggressive follows closer, with firmer gas and braking.\n"
+"Relaxed follows at the same distance as Standard, with gentler acceleration.\n"
+"Use the steering wheel distance button on supported cars."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Stay engaged while the driver is distracted."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steer Left"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steer Left to Start Lane Change Once Safe"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steer Right"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steer Right to Start Lane Change Once Safe"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steering Assist Temporarily Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"SunnyConf\n"
+"pairing code"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "System Initializing"
 msgstr ""
 
 #: openpilot/selfdrive/ui/onroad/alert_renderer.py
 msgid "System Unresponsive"
 msgstr ""
 
-#: openpilot/selfdrive/ui/onroad/alert_renderer.py
-msgid "Reboot Device"
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "TAKE CONTROL"
 msgstr ""
 
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "TAKE CONTROL IMMEDIATELY"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "TEMP"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Take Control"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the alert to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the brake pedal to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the driver to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the driving path to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the lead car indicator"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the max speed to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the steering wheel to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap “SET” in the image to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Target Branch"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Tethering Password"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The Driving Path"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The Lead Car Indicator"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "The device clock is not ready. Check the internet connection and try again after the clock syncs."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The lead car indicator is displayed as a triangle under the lead car."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The sequence of turn signal and wheel nudge will prompt openpilot to change lanes."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "These are usually located on the steering wheel or on a control lever near the steering column."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This guide can be replayed at any time from the device settings."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This is only a maximum, not a set speed. openpilot may drive slower for curves, the road scene, red lights, and stop signs."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This means openpilot is designed to work with you, not without you."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "To read more about openpilot, visit github.com/commaai/openpilot and join the community at discord.comma.ai."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Toggles"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Too Distracted"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Touch Steering Wheel"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Touch Steering Wheel: No Face Detected"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Turn Exceeds Steering Limit"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Turn-by-turn navigation with a route map. Set a destination from comma connect."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "UI Debug Mode"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "UNINSTALL"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "UPDATE"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Uninstall"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Unknown"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Update check needed. Connect to the internet to check for updates. If you don't connect, sunnypilot won't engage in %1."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Update failed. Ensure the software is correctly installed. Uninstall and re-install if this error persists, or reflash the device at flash.comma.ai."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Updates are only downloaded while the car is off."
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Upgrade Now"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Upload cabin camera data to help improve driver monitoring."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Upload data from the driver facing camera and help improve the driver monitoring algorithm."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/alerts_offroad.json
+msgid "Uploads ignored. Uploads are being ignored due to a potential safety policy violation. Contact comma.ai/support if you believe this was made in error."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Use Android Debug Bridge (ADB) over USB or the network."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Use Metric System"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Use alpha openpilot longitudinal control instead of stock ACC. This may disable Automatic Emergency Braking (AEB)."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Use the sunnypilot system for adaptive cruise control and lane keep driver assistance. Your attention is required at all times to use this feature."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "VEHICLE"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "VIEW"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Vehicle Sensors Calibrating"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Vehicle Sensors Invalid"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "WARNING: alpha longitudinal control may disable Automatic Emergency Braking (AEB)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Waiting to start"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid ""
+"Warn when you drift across a detected lane line.\n"
+"Only above 31 mph (50 km/h), with no turn signal."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Warning: This grants SSH access to all public keys in your GitHub settings. Never enter a GitHub username other than your own. A comma employee will NEVER ask you to add their GitHub username."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Welcome to openpilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Welcome to sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "What is openpilot?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "When enabled, pressing the accelerator pedal will disengage sunnypilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When it's safe, gently nudge the steering wheel towards your desired lane."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When you are ready to engage openpilot at a comfortable speed, engage the cruise control system and press “SET” to begin."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When you encounter a potentially unsafe situation or need to exit a highway, disengage openpilot by pressing the brake pedal."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "While openpilot is engaged, you may keep your hands on the wheel to override steering controls."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Wi-Fi"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Wi-Fi Network Metered"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "With openpilot engaged, turn on your signal and check your surroundings."
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Wrong password"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Yes"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service in order to use sunnypilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "You must pay attention at all times."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "You must stay alert and be ready to retake control of the vehicle at all times."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Your attention is required at all times to drive with openpilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Your preference can be changed at any time in Settings. Would you like to share your data?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"accept\n"
+"terms"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "active"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "active model"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "aggressive"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "allow data uploading"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "alpha longitudinal"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "always-on driver monitor"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "apn settings"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "backing up"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "backup"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "backup settings"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
+msgid "become a sunnypilot sponsor"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "big model"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "big models"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "blendful (alpha)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "branch"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+#: openpilot/selfdrive/ui/mici/onroad/cabin_camera_dialog.py
 #: openpilot/selfdrive/ui/onroad/cabin_camera_dialog.py
 msgid "camera starting"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/offroad_alerts.py
-msgid "no alerts"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "cancel download"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "cancel verification"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "canceling..."
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"caution: installing\n"
+"3rd party software"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "cellular metered"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "check for update"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "checking..."
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "choose software"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "claim prime trial"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "clear cache"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "clearing..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "comma prime"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "connect"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"connect to\n"
+"continue"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"connect to\n"
+"internet"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid ""
+"connect to an\n"
+"unmetered network"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "connected"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "connecting..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "custom model only"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "custom software URL..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"decline &\n"
+"uninstall"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+#: openpilot/system/ui/widgets/network.py
+msgid "default"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "developer"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "device"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "device ID"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "device id"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
+msgid "disengage to enable always offroad"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "do you want to share video data for training?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "down"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+#: openpilot/system/ui/mici_setup.py
+msgid "download failed"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "download update"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "downloaded"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "downloading"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+#: openpilot/system/ui/mici_setup.py
+msgid "downloading..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"driver\n"
+"camera preview"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "driver camera data"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"driver monitoring\n"
+"check"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "driving"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "driving personality"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "edit"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "enable ADB"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "enable SSH"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
@@ -1177,8 +1828,99 @@ msgid ""
 "longitudinal"
 msgstr ""
 
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "enable roaming"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "enable sunnylink"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "enable sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "enable tethering"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "ssh keys"
+msgid "enabling alpha longitudinal"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "enter APN..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "enter GitHub username..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "enter SunnyConf pairing code"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "enter password..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "error"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "failed"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "failed to check for update"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "failed to update"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "favorites"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "fetching..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "finalizing update..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "firehose"
+msgstr ""
+
+#: openpilot/system/ui/widgets/network.py
+msgid "for \"{}\""
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "getting ready"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"how to restore to a\n"
+"factory state later"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid "initial max speed"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "install now"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "install openpilot"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
@@ -1187,96 +1929,34 @@ msgid ""
 "mode"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "longitudinal maneuver mode"
+#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
+#: openpilot/selfdrive/ui/mici/onroad/hud_renderer.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "km/h"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid "kph"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "lane departure warnings"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "language"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "lateral maneuver mode"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "alpha longitudinal"
+#: openpilot/system/ui/widgets/network.py
+msgid "leave blank for automatic configuration"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "navigation (alpha)"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "ui debug mode"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "enter GitHub username..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "not set"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Grant SSH access to all public keys in your GitHub settings. Only enter your own username."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Use Android Debug Bridge (ADB) over USB or the network."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "enable ADB"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Access the device remotely using your SSH keys."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "enable SSH"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Control the car with a joystick for debugging."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Run longitudinal maneuvers for testing gas and brake control."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Run lateral maneuvers for testing steering control."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Use alpha openpilot longitudinal control instead of stock ACC. This may disable Automatic Emergency Braking (AEB)."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Turn-by-turn navigation with a route map. Set a destination from comma connect."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Show touch locations and the UI frame rate."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "enabling alpha longitudinal"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "scroll to continue"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "WARNING: alpha longitudinal control may disable Automatic Emergency Braking (AEB)"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "On this car, openpilot defaults to the stock system's built-in ACC."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Enabling this will switch to openpilot longitudinal control."
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "left"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
@@ -1284,39 +1964,174 @@ msgid "loading..."
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
-msgid "Please connect to Wi-Fi to fetch your key."
+msgid "longitudinal maneuver mode"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "device ID"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "looking for driver"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "serial"
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"make sure comma\n"
+"four can see your face"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+#: openpilot/system/ui/widgets/network.py
+msgid "metered"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
+msgid "models"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+#: openpilot/selfdrive/ui/mici/onroad/hud_renderer.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "mph"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "navigation (alpha)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "network"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "network usage"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "never"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "next"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/offroad_alerts.py
+msgid "no alerts"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "no internet"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "no sim"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "no, don't upload"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "not connected"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "not in range"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "not set"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "now"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "obtaining IP..."
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "openpilot Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot can detect 2 cars simultaneously. The second triangle will appear when a cut-in is detected."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot cannot:"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot is an advanced driver assistance system."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot is controlled using your car's cruise control inputs."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot monitors your awareness through the device's driver-facing camera."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot uses the road-facing camera to plan the best path to drive."
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "openpilot will disengage"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "or go to https://sunnypilot.ai/terms"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "pair"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
 msgid "pair to connect"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "reset calibration"
+#: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
+msgid "pair with sunnylink"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "reset"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "paired"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "reboot"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "please connect to WiFi & try again"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "please reboot & try again"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
 msgid "power off"
 msgstr ""
 
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "progress"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "queued"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "use metric units"
+msgid "reboot"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"reboot\n"
+"device"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
@@ -1327,14 +2142,40 @@ msgstr ""
 msgid "record & upload mic audio"
 msgstr ""
 
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "refresh models"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
 msgid "regulatory info"
 msgstr ""
 
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "relaxed"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid ""
-"driver\n"
-"camera preview"
+msgid "reset"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "reset calibration"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "restore"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "restore settings"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "restoring"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "resuming..."
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
@@ -1343,20 +2184,37 @@ msgid ""
 "training guide"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid ""
-"terms &\n"
-"conditions"
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "right"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/widgets/dialog.py
+msgid "scroll for details"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "scroll to continue"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "searching for networks"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "select model"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "language"
+msgid "serial"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid ""
-"SunnyConf\n"
-"pairing code"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "settings backed up"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "slide to"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
@@ -1371,469 +2229,8 @@ msgid ""
 "and reboot"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "paired"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Please connect to Wi-Fi to complete initial pairing."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Mount the device within 4° left or right and 5° up or 9° down. openpilot calibrates continuously; resetting is rarely needed. Resetting clears learned calibration."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Upload cabin camera data to help improve driver monitoring."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid ""
-"Record microphone audio while driving.\n"
-"Audio is included in dashcam videos in sunnylink."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Preview the cabin camera to check driver monitoring visibility. The vehicle must be off."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Set"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Not set"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Device must be registered with the comma.ai backend to pair."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "Disengage to {action}"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "claim prime trial"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "upgrade to prime"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
-msgid "enter SunnyConf pairing code"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "aggressive"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "standard"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "relaxed"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "driving personality"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "lane departure warnings"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "always-on driver monitor"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "enable sunnypilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid ""
-"Standard is recommended.\n"
-"Aggressive follows closer, with firmer gas and braking.\n"
-"Relaxed follows at the same distance as Standard, with gentler acceleration.\n"
-"Use the steering wheel distance button on supported cars."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid ""
-"Warn when you drift across a detected lane line.\n"
-"Only above 31 mph (50 km/h), with no turn signal."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid "Monitor the driver even when sunnypilot is not engaged."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
-msgid ""
-"Enable to use sunnypilot driver assistance.\n"
-"Disable to use your car's stock driver assistance."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
-msgid "initial max speed"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
-msgid "KPH"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
-msgid "MPH"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
-msgid ""
-"Max speed when engaging openpilot.\n"
-"If you are already driving faster, your current speed is used.\n"
-"Resume restores the previous max speed."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
-msgid "kph"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "connecting..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-msgid "wi-fi"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-msgid "not connected"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-msgid "no sim"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-msgid "starting"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
-msgid "obtaining IP..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "enable tethering"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "tethering password"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "network usage"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "enable roaming"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "apn settings"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "edit"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "cellular metered"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "enter APN..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "Share the device's internet connection through a Wi-Fi hotspot."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "enter password..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "Metered prevents large uploads on this Wi-Fi connection. Default uses the network's detected setting."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "Allow cellular data roaming."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "Set the access point name required by your cellular carrier. Leave blank for automatic configuration."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
-msgid "Prevent large uploads over the cellular connection."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "slide to forget"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "searching for networks"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "wrong password"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "connect"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "starting..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "tethering"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "connected"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
-msgid "not in range"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "driving"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "network"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "device"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "software"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "developer"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
-msgid "firehose"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "version"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "branch"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "check for update"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "install now"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "target branch"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "uninstall sunnypilot"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "uninstall"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "Select the software branch to download on the next update check."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "Remove openpilot from this device."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid ""
-"updater failed\n"
-"to respond"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "Failed to get available branches. Ensure you're connected to the internet and try again."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "failed to update"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "download update"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "up to date"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/widgets/dialog.py
-msgid "scroll for details"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "small model"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "big model"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "unavailable"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "getting ready"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "active model"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "select model"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "refresh models"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "cancel download"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "clear cache"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "blendful (alpha)"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "custom model only"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "{model} (default)"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "Adds a gentle nudge toward lane center on top of the model's own steering, stronger when lane lines are clear. Yields around obstacles. Not available with the Default model."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "small models"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "big models"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "clearing..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "fetching..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "error"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "favorites"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "canceling..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "active"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "No models available"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "No models are available for this hardware yet. Connect to the internet and refresh the model list."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "slide to"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "download failed"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "verifying"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "cancel verification"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "progress"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "downloaded"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "resuming..."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "downloading"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
-msgid "queued"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
-msgid "sunnylink"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
-msgid "models"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
+msgid "slide to backup"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
@@ -1844,94 +2241,36 @@ msgstr ""
 msgid "slide to force offroad"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
-msgid "disengage to enable always offroad"
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "slide to forget"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
-msgid "The device clock is not ready. Check the internet connection and try again after the clock syncs."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "sunnypilot learns to drive by watching humans, like you, drive."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "Firehose Mode maximizes your training data uploads to improve openpilot."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "More data means bigger models, which means better driving."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "For maximum effectiveness, bring your device inside weekly."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "Connect it to a good USB-C adapter and Wi-Fi."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "Firehose Mode can also work while you're driving if connected to a hotspot or unlimited SIM card."
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "uploaded segments:"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+#: openpilot/system/ui/mici_setup.py
 msgid ""
-"connect to an\n"
-"unmetered network"
+"slide to install\n"
+"custom software"
 msgstr ""
 
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "ACTIVE"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
-msgid "INACTIVE: connect to an unmetered network"
-msgstr ""
-
-#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
-msgid "Ensure you're connected to the internet and try again."
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "device id"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "sponsor tier"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "backup settings"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "restore settings"
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"slide to install\n"
+"openpilot"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
 msgid "slide to restore"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "slide to backup"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "small model"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "enable sunnylink"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "small models"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "sunnylink uploader"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "thanks"
+#: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
+msgid "software"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
@@ -1939,19 +2278,31 @@ msgid "sponsor"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "pair"
+msgid "sponsor tier"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "no internet"
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "ssh keys"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "please connect to WiFi & try again"
+#: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
+msgid "standard"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "backing up"
+#: openpilot/system/ui/mici_setup.py
+msgid "start"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "starting"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "starting..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/settings.py
+msgid "sunnylink"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
@@ -1959,38 +2310,226 @@ msgid "sunnylink dongle id not found"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "please reboot & try again"
+msgid "sunnylink uploader"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "sunnypilot Longitudinal Control (Alpha)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "sunnypilot Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "sunnypilot is continuously calibrating, resetting is rarely required. Resetting calibration will restart sunnypilot if the car is powered on."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "sunnypilot learns to drive by watching humans, like you, drive."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid ""
+"sunnypilot learns to drive by watching humans, like you, drive.\n"
+"\n"
+"Firehose Mode allows you to maximize your training data uploads to improve openpilot's driving models. More data means bigger models, which means better driving."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "sunnypilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "sunnypilot uses the cabin camera to check if the driver is distracted."
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"swipe down to go\n"
+"back and try again"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "swipe down to go back"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "swipe for QR code"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "take control"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "target branch"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"terms &\n"
+"conditions"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"terms of\n"
+"service"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "tethering"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "tethering password"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "backup"
+msgid "thanks"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "failed"
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "turn exceeds limit"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "restoring"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "restore"
-msgstr ""
-
-#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
-msgid "settings backed up"
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "ui debug mode"
 msgstr ""
 
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/sunnylink.py
 msgid "unable to restore"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
-msgid "pair with sunnylink"
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "unavailable"
 msgstr ""
 
-#: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
-msgid "become a sunnypilot sponsor"
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "uninstall"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "uninstall sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+#: openpilot/system/ui/widgets/network.py
+msgid "unmetered"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "up"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "up to date"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked never"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked {}"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "update available"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid ""
+"updater failed\n"
+"to respond"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "upgrade to prime"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid "uploaded segments:"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "use metric units"
+msgstr ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "verifying"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "version"
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"waiting for\n"
+"internet..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "what is sunnypilot?"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "wi-fi"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "wrong password"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "{minutes} minute Left"
+msgid_plural "{minutes} minutes Left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
+msgid "{model} (default)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "{} ALERT"
+msgid_plural "{} ALERTS"
+msgstr[0] ""
+msgstr[1] ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "• It has not been tested by comma."
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "• It may damage your device and/or vehicle."
+msgstr ""
+
+#: openpilot/system/ui/mici_setup.py
+msgid "• It may not comply with safety standards."
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "✓ SUBSCRIBED"
 msgstr ""
 
