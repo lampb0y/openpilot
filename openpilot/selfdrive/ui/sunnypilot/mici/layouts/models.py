@@ -22,6 +22,14 @@ from openpilot.system.ui.widgets import Widget
 from openpilot.system.ui.widgets.label import UnifiedLabel
 from openpilot.system.ui.widgets.scroller import NavScroller
 
+
+def _display_model_name(name: str) -> str:
+  base = name.removesuffix(" (Default)")
+  if base != name:
+    return tr("{model} (default)").format(model=base.lower())
+  return name.lower()
+
+
 def _model_info() -> tuple[str, str, str]:
   """(active model, info header, info text) for the panel. Runner-matched: the
   active line names what actually drives, and a notable big-model state takes
@@ -32,13 +40,13 @@ def _model_info() -> tuple[str, str, str]:
   if carry_display is None:
     big = get_selected_bundle(ui_state.params, "chestnut")
     carry_display = big.displayName if big else default_model_name("chestnut")
-  active_text = (carry_display or active_name).lower()
+  active_text = _display_model_name(carry_display or active_name)
   if state == 'failed':
     return active_text, tr("big model"), tr("unavailable")
   if state == 'loading':
     return active_text, tr("big model"), tr("getting ready")
   header = tr("small model") if source == "chestnut" else tr("big model")
-  return active_text, header, other_name.lower()
+  return active_text, header, _display_model_name(other_name)
 
 
 class CurrentModelInfo(Widget):
@@ -131,7 +139,7 @@ class ModelsLayoutMici(NavScroller):
     active = active_source()
     for source, label in (("qcom", tr("small models")), ("chestnut", tr("big models"))):
       bundle = get_selected_bundle(ui_state.params, source)
-      value = (bundle.internalName if bundle else default_model_name(source)).lower()
+      value = _display_model_name(bundle.internalName if bundle else default_model_name(source))
       if source == active:
         value += f" ({tr('active')})"
       btn = BigButton(label.lower(), value=value)
@@ -153,14 +161,15 @@ class ModelsLayoutMici(NavScroller):
     folders = self._get_grouped_bundles(bundles, favorites)
 
     folder_buttons = []
-    default_btn = BigButton(default_model_name(source).lower())
+    default_btn = BigButton(_display_model_name(default_model_name(source)))
     default_btn.set_click_callback(lambda s=source: self._select_default(s))
     folder_buttons.append(default_btn)
 
     for folder in sorted(folders.keys(), key=lambda f: max((bundle.index for bundle in folders[f]), default=-1), reverse=True):
-      btn = BigButton(folder.lower())
+      is_favorites = folder.lower() == "favorites"
+      btn = BigButton(tr("favorites") if is_favorites else folder.lower())
       btn.set_click_callback(lambda f=folder: self._select_folder(f))
-      if folder.lower() == "favorites":
+      if is_favorites:
         folder_buttons.insert(0, btn)
       else:
         folder_buttons.append(btn)
