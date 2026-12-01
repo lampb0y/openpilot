@@ -6,14 +6,16 @@ See the LICENSE.md file in the root directory for more details.
 """
 
 
-from openpilot.cereal import custom
+from openpilot.cereal import custom, log
 from openpilot.common.realtime import DT_CTRL
 from openpilot.sunnypilot.mads.state import StateMachine, SOFT_DISABLE_TIME
 from openpilot.selfdrive.selfdrived.events import ET, NormalPermanentAlert, Events
 from openpilot.sunnypilot.selfdrive.selfdrived.events import EventsSP, EVENTS_SP
 from openpilot.common.test import OpenpilotTestCase
+from openpilot.selfdrive.test.replay_driver_monitoring import driver_monitoring_replay_input
 
 State = custom.ModularAssistiveDrivingSystem.ModularAssistiveDrivingSystemState
+EventName = log.OnroadEvent.EventName
 EventNameSP = custom.OnroadEventSP.EventName
 
 # The event types that maintain the current state
@@ -52,6 +54,64 @@ class TestMADSStateMachine(OpenpilotTestCase):
   def clear_events(self):
     self.events.clear()
     self.events_sp.clear()
+
+  def test_driver_monitoring_timeout_does_not_disengage_active_mads(self):
+    for alert in (EventName.driverDistracted3, EventName.driverUnresponsive3):
+      with self.subTest(alert=alert):
+        self.clear_events()
+        self.state_machine.state = State.enabled
+        self.events.add(alert)
+        self.events.add(EventName.tooDistracted)
+
+        assert self.state_machine.update() == (True, True)
+
+        self.events_sp.add(EventNameSP.lkasDisable)
+        assert self.state_machine.update() == (False, False)
+
+  def test_driver_monitoring_replay_mute(self):
+    msg = log.Event.new_message(logMonoTime=123, valid=True)
+    dm = msg.init("driverMonitoringState")
+    dm.activePolicy = "vision"
+    dm.isRHD = True
+    dm.alertLevel = "three"
+    dm.lockout = True
+    dm.alwaysOnLockout = True
+    dm.noResponseForceDecel = True
+    dm.visionPolicyState.isDistracted = True
+    dm.visionPolicyState.distractedTypes.eye = True
+    dm.visionPolicyState.distractedTypes.sleep = True
+    dm.visionPolicyState.uncertainOffroadAlertPercent = 100
+    recorded = msg.as_reader()
+
+    for mute in (False, True):
+      with self.subTest(mute=mute):
+        replay = driver_monitoring_replay_input(recorded, mute)
+        assert replay.logMonoTime == 123 and replay.valid
+        replay_dm = replay.driverMonitoringState
+        assert replay_dm.isRHD and replay_dm.activePolicy == "vision"
+        if mute:
+          assert replay_dm.alertLevel == "none"
+          assert not replay_dm.lockout and not replay_dm.alwaysOnLockout
+          assert not replay_dm.noResponseForceDecel
+          assert not replay_dm.visionPolicyState.isDistracted
+          assert not replay_dm.visionPolicyState.distractedTypes.eye
+          assert not replay_dm.visionPolicyState.distractedTypes.sleep
+          assert replay_dm.visionPolicyState.uncertainOffroadAlertPercent == 0
+        else:
+          assert replay is recorded
+
+        self.clear_events()
+        self.state_machine.state = State.paused
+        # Mock selfdrived's monitoring event production using the replay input.
+        if replay_dm.lockout or replay_dm.alwaysOnLockout:
+          self.events.add(EventName.tooDistracted)
+        self.events_sp.add(EventNameSP.silentLkasEnable)
+        assert self.state_machine.update() == (True, mute)
+
+        self.events_sp.add(EventNameSP.lkasDisable)
+        assert self.state_machine.update() == (False, False)
+
+    assert recorded.driverMonitoringState.alertLevel == "three"
 
   def test_immediate_disable(self):
     for state in ALL_STATES:

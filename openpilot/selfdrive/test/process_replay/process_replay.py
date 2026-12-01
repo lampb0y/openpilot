@@ -6,7 +6,7 @@ import heapq
 import signal
 import numpy as np
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from itertools import islice
 from typing import Any
 from collections.abc import Callable, Iterable
@@ -29,6 +29,7 @@ from openpilot.selfdrive.car.card import convert_to_capnp
 from openpilot.system.manager.process import NativeProcess, PythonProcess
 from openpilot.selfdrive.test.process_replay.vision_meta import meta_from_camera_state, available_streams
 from openpilot.selfdrive.test.process_replay.capture import ProcessOutputCapture
+from openpilot.selfdrive.test.replay_driver_monitoring import driver_monitoring_replay_input
 from openpilot.tools.lib.logreader import LogIterable
 from openpilot.tools.lib.framereader import FrameReader
 
@@ -638,10 +639,16 @@ def replay_process(
   fingerprint: str | None = None, return_all_logs: bool = False, custom_params: dict[str, Any] | None = None,
   captured_output_store: dict[str, dict[str, str]] | None = None, disable_progress: bool = False
 ) -> list[capnp._DynamicStructReader]:
+  """Replay processes offline. REPLAY_MUTE_DRIVER_MONITORING=1 supplies neutral monitoring inputs."""
   if isinstance(cfg, ProcessConfig):
     cfgs = [cfg]
   else:
     cfgs = list(cfg)
+
+  mute_driver_monitoring = os.environ.get("REPLAY_MUTE_DRIVER_MONITORING") == "1"
+  if mute_driver_monitoring:
+    cfgs = [replace(config, subs=list(dict.fromkeys([*config.subs, "selfdriveStateSP", "onroadEventsSP"])))
+            if config.proc_name == "selfdrived" else config for config in cfgs]
 
   from openpilot.selfdrive.test.process_replay.migration import migrate_all
 
@@ -649,7 +656,8 @@ def replay_process(
                          manager_states=True,
                          panda_states=any("pandaStates" in cfg.pubs for cfg in cfgs),
                          camera_states=any(len(cfg.vision_pubs) != 0 for cfg in cfgs))
-  process_logs = _replay_multi_process(cfgs, all_msgs, frs, fingerprint, custom_params, captured_output_store, disable_progress)
+  process_logs = _replay_multi_process(cfgs, all_msgs, frs, fingerprint, custom_params, captured_output_store, disable_progress,
+                                       mute_driver_monitoring=mute_driver_monitoring)
 
   if return_all_logs:
     keys = {m.which() for m in process_logs}
@@ -665,7 +673,8 @@ def replay_process(
 
 def _replay_multi_process(
   cfgs: list[ProcessConfig], lr: LogIterable, frs: dict[str, FrameReader] | None, fingerprint: str | None,
-  custom_params: dict[str, Any] | None, captured_output_store: dict[str, dict[str, str]] | None, disable_progress: bool
+  custom_params: dict[str, Any] | None, captured_output_store: dict[str, dict[str, str]] | None, disable_progress: bool,
+  *, mute_driver_monitoring: bool = False,
 ) -> list[capnp._DynamicStructReader]:
   if fingerprint is not None:
     params_config = generate_params_config(lr=lr, fingerprint=fingerprint, custom_params=custom_params)
@@ -714,6 +723,7 @@ def _replay_multi_process(
         _, index = heapq.heappop(internal_pub_index_heap)
         msg = internal_pub_queue[index]
 
+      msg = driver_monitoring_replay_input(msg, mute_driver_monitoring)
       target_containers = pubs_to_containers[msg.which()]
       for container in target_containers:
         output_msgs = container.run_step(msg, frs)
