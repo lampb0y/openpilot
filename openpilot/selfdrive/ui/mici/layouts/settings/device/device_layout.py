@@ -10,7 +10,7 @@ from openpilot.selfdrive.ui.mici.layouts.settings.device.prime import PrimeScrol
 from openpilot.system.ui.widgets.scroller import NavRawScrollPanel, NavScroller
 from openpilot.selfdrive.ui.mici.widgets.info import InfoLayoutMici
 from openpilot.selfdrive.ui.mici.widgets.button import BigButton, BigCircleButton, BigToggle, BigParamControl
-from openpilot.selfdrive.ui.mici.widgets.dialog import BigDialog, BigConfirmationDialog
+from openpilot.selfdrive.ui.mici.widgets.dialog import BigDialog, BigConfirmationDialog, BigInputDialog
 from openpilot.selfdrive.ui.mici.onroad.cabin_camera_dialog import CabinCameraDialog
 from openpilot.selfdrive.ui.mici.layouts.onboarding import TrainingGuide, TermsPage
 from openpilot.selfdrive.ui.layouts.settings.common import restart_needed_callback
@@ -237,10 +237,21 @@ class DeviceLayoutMici(NavScroller):
     language_btn.set_click_callback(lambda: gui_app.push_widget(LanguageSelectPage()))
     language_btn.set_enabled(ui_state.is_offroad)
 
+    pairing_code_btn = BigButton(tr("SunnyConf\npairing code"), tr("Set") if ui_state.params.get("SunnyconfPairingCode") else tr("Not set"),
+                                 gui_app.texture("icons_mici/settings/device/info.png", 64, 64))
+
+    def save_pairing_code(code: str):
+      ui_state.params.put("SunnyconfPairingCode", code)
+      pairing_code_btn.set_value(tr("Set") if code else tr("Not set"))
+
+    pairing_code_btn.set_click_callback(lambda: gui_app.push_widget(BigInputDialog(
+      tr("enter SunnyConf pairing code"), minimum_length=0, confirm_callback=save_pairing_code)))
+
     self._scroller.add_widgets([
       DeviceInfoLayoutMici(),
       self._pairing_button,
       language_btn,
+      pairing_code_btn,
       self._metric_toggle,
       record_front,
       record_mic,

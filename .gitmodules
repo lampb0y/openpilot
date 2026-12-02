@@ -20,3 +20,7 @@
 	path = openpilot/sunnypilot/neural_network_data
   url = https://github.com/sunnypilot/neural-network-data.git
 
+
+[submodule "sunnyconf"]
+	path = openpilot/sunnyconf
+	url = https://github.com/Falseclock/sunnyconf.git
