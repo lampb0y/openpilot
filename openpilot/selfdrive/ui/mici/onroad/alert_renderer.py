@@ -247,8 +247,11 @@ class AlertRenderer(Widget, SpeedLimitAlertRenderer):
   def _draw_text(self, alert: Alert, alert_layout: AlertLayout) -> None:
     icon_side = alert_layout.icon.side if alert_layout.icon is not None else None
 
-    # TODO: hack
-    alert_text1 = alert.text1.lower().replace('calibrating: ', 'calibrating:\n')
+    alert_text1 = alert.text1.lower()
+    if alert.alert_type in ('calibrationIncomplete/permanent', 'calibrationRecalibrating/permanent'):
+      title, _, progress = alert_text1.rpartition(' ')
+      if title and progress.endswith('%'):
+        alert_text1 = f"{title}\n{progress}"
     # TODO: there should be a common way to determine font size based on text length to maximize rect
     if len(alert_text1) <= 12:
       font_size = 92 - 10
@@ -261,7 +264,7 @@ class AlertRenderer(Widget, SpeedLimitAlertRenderer):
       font_size -= 10
 
     # keep one-line titles on one line next to the confidence ball
-    if '\n' not in alert_text1 and ' ' in alert_text1:
+    if '\n' not in alert_text1:
       font = gui_app.font(FontWeight.DISPLAY)
       while font_size > ALERT_TITLE_MIN_FONT and \
             measure_text_cached(font, alert_text1, font_size, font_size * ALERT_TITLE_LETTER_SPACING).x > alert_layout.text_rect.width:

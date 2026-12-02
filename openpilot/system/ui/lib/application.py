@@ -111,7 +111,7 @@ class TextAlignmentVertical(IntEnum):
 
 def font_fallback(font: rl.Font) -> rl.Font:
   """Use a Noto fallback for languages not covered by Inter."""
-  if multilang.requires_font_fallback():
+  if multilang.requires_font_fallback() and font is not gui_app.font(FontWeight.UNIFONT):
     return gui_app.fallback_font()
   return font
 

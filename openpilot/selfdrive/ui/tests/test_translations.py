@@ -48,6 +48,25 @@ def load_po_text(po_path: Path) -> str:
 
 
 class TestTranslations(OpenpilotTestCase):
+  def test_simplified_chinese_font_covers_catalog(self):
+    try:
+      from fontTools.ttLib import TTFont
+    except ImportError:
+      self.skipTest("FontTools is required for checking font coverage")
+
+    _, entries = parse_po(PO_DIR / "app_zh-CHS.po")
+    expected = {
+      ord(char)
+      for entry in entries
+      for translation in (entry.msgstr, *entry.msgstr_plural.values())
+      for char in translation
+      if char.isprintable()
+    }
+    font_path = PO_DIR.parent.parent / "assets/fonts/NotoSansCJKsc-Regular.otf"
+    with TTFont(font_path) as font:
+      missing = expected - font.getBestCmap().keys()
+    assert not missing, "Missing glyphs in Noto Sans CJK SC: " + " ".join(f"{chr(cp)} (U+{cp:04X})" for cp in sorted(missing))
+
   @parameterized.expand(sorted(TRANSLATION_LANGUAGES.values()))
   def test_translation_file_exists(self, language_code: str):
     po_path = PO_DIR / f"app_{language_code}.po"
