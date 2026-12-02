@@ -1151,6 +1151,22 @@ msgstr "重启"
 msgid "Resume Driving Manually"
 msgstr "请手动继续行驶"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Reverse"
+msgstr "倒档"
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid ""
+"Reverse\n"
+"Gear"
+msgstr "倒档"
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Reverse Gear"
+msgstr "倒档"
+
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "Review Training Guide"
 msgstr "查看训练指南"
