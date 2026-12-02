@@ -141,3 +141,52 @@ jobs:
           path: prebuilt.tar.gz
           if-no-files-found: error
           compression-level: 0
+
+  publish-staging:
+    if: github.repository == 'lampb0y/openpilot' && github.ref == 'refs/heads/pre'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified prebuilt
+        uses: actions/download-artifact@v4
+        with:
+          name: prebuilt-${{ github.sha }}
+          path: ${{ runner.temp }}/artifact
+
+      - name: Publish staging snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          release_dir=$(mktemp -d)
+          tar -xzf "$RUNNER_TEMP/artifact/prebuilt.tar.gz" -C "$release_dir"
+          cd "$release_dir"
+          test -f prebuilt
+          version=$(sed -n 's/^#define SUNNYPILOT_VERSION "\([^"]*\)"$/\1/p' openpilot/sunnypilot/common/version.h)
+          test -n "$version"
+
+          git init --initial-branch=staging
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config credential.helper ''
+          git config --add credential.helper '!gh auth git-credential'
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git add -f .
+          if git ls-files --stage | awk '$1 == "160000" { print; found = 1 } END { exit !found }'; then
+            echo "::error::The release tree contains Git submodule entries"
+            exit 1
+          fi
+          git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (staging)
+          date: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+          pre commit: $GITHUB_SHA"
+
+          refs=$(git ls-remote --refs origin refs/heads/pre refs/heads/staging)
+          pre=$(awk '$2 == "refs/heads/pre" { print $1 }' <<< "$refs")
+          staging=$(awk '$2 == "refs/heads/staging" { print $1 }' <<< "$refs")
+          if [[ "$pre" != "$GITHUB_SHA" ]]; then
+            echo "::notice::A newer pre commit superseded this build"
+            exit 0
+          fi
+          test -n "$staging"
+          git push --force-with-lease="refs/heads/staging:$staging" origin HEAD:refs/heads/staging
