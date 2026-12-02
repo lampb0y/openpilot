@@ -160,8 +160,7 @@ class AlertItem(Widget):
 
   def _split_text(self, text: str) -> tuple[str, str]:
     """Split text into title (first sentence) and body (remaining text)."""
-    # Find the end of the first sentence (period, exclamation, or question mark followed by space or end)
-    match = re.search(r'[.!?](?:\s+|$)', text)
+    match = re.search(r'[。！？]|[.!?](?:\s+|$)', text)
     if match:
       # Found a sentence boundary - split at the end of the sentence
       title = text[:match.start()].strip()
@@ -397,7 +396,7 @@ class MiciOffroadAlerts(NavScroller):
       alert_json = pending_params[alert_data.key]
 
       if alert_json:
-        text = alert_json.get("text", "").replace("%1", alert_json.get("extra", ""))
+        text = tr(alert_json.get("text", "")).replace("%1", alert_json.get("extra", ""))
 
       if text and not alert_data.visible:
         # Bump newly visible alerts to the top, severity sort keeps it at the top of its category
