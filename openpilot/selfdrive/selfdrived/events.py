@@ -778,12 +778,12 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
 
   EventName.reverseGear: {
     ET.PERMANENT: Alert(
-      "Reverse\nGear",
+      tr_noop("Reverse\nGear"),
       "",
       AlertStatus.normal, AlertSize.full,
       Priority.LOWEST, VisualAlert.none, AudibleAlert.none, .2, creation_delay=0.5),
-    ET.USER_DISABLE: UserImmediateDisableAlert("Reverse Gear"),
-    ET.NO_ENTRY: NoEntryAlert("Reverse Gear"),
+    ET.USER_DISABLE: UserImmediateDisableAlert(tr_noop("Reverse Gear")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Reverse Gear")),
   },
 
   # On cars that use stock ACC the car can decide to cancel ACC for various reasons.
@@ -898,12 +898,12 @@ if HARDWARE.get_device_type() == 'mici':
     },
     EventName.reverseGear: {
       ET.PERMANENT: Alert(
-        "Reverse",
+        tr_noop("Reverse"),
         "",
         AlertStatus.normal, AlertSize.full,
         Priority.LOWEST, VisualAlert.none, AudibleAlert.none, .2, creation_delay=0.5),
-      ET.USER_DISABLE: UserImmediateDisableAlert("Reverse"),
-      ET.NO_ENTRY: NoEntryAlert("Reverse"),
+      ET.USER_DISABLE: UserImmediateDisableAlert(tr_noop("Reverse")),
+      ET.NO_ENTRY: NoEntryAlert(tr_noop("Reverse")),
     },
     EventName.personalityChanged: {},
   })
