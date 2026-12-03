@@ -2,7 +2,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 PAGE = Path(__file__).with_name("SunnyLink-Offline.html")
-PORT = 8766
+PORT = 38765
 
 
 class OfflinePageHandler(BaseHTTPRequestHandler):
