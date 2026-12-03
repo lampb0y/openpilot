@@ -5,7 +5,7 @@ import platform
 from opendbc.car.structs import car
 from openpilot.cereal import custom
 from openpilot.common.params import Params
-from openpilot.common.hardware import PC, COMMA_HARDWARE
+from openpilot.common.hardware import PC, COMMA_HARDWARE, HARDWARE
 from openpilot.system.manager.process import PythonProcess, NativeProcess, DaemonProcess
 from openpilot.common.hardware.hw import Paths
 
@@ -202,5 +202,8 @@ if os.path.exists("../../third_party/copyparty/copyparty-sfx.py"):
 # Register the daemon only when the submodule has been checked out.
 if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sunnyconf", "daemon", "main.py")):
   procs.append(PythonProcess("sunnyconf", "openpilot.sunnypilot.sunnyconf_launcher", always_run))
+
+if HARDWARE.get_device_type() == "mici":
+  procs.append(PythonProcess("sunnylink_offline", "openpilot.sunnypilot.sunnylink.offline_web", always_run))
 
 managed_processes = {p.name: p for p in procs}

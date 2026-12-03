@@ -1,14 +1,14 @@
-name: Fork prebuilt
+name: Fork dev prebuilt
 
 on:
   push:
-    branches: [pre]
+    branches: [dev]
 
 permissions:
   contents: read
 
 concurrency:
-  group: fork-prebuilt-pre
+  group: fork-prebuilt-dev
   cancel-in-progress: true
 
 env:
@@ -124,6 +124,9 @@ jobs:
         run: |
           test -f "$BUILD_DIR/prebuilt"
           test -s "$BUILD_DIR/openpilot/sunnyconf/daemon/main.py"
+          offline_dir=openpilot/sunnypilot/sunnylink
+          cmp "$offline_dir/SunnyLink-Offline.html" "$BUILD_DIR/$offline_dir/SunnyLink-Offline.html"
+          test -s "$BUILD_DIR/$offline_dir/offline_web.py"
           font=openpilot/selfdrive/assets/fonts/NotoSansCJKsc-Regular.otf
           cmp "$font" "$BUILD_DIR/$font"
           test "$(head -c 4 "$BUILD_DIR/$font")" = OTTO
@@ -142,8 +145,8 @@ jobs:
           if-no-files-found: error
           compression-level: 0
 
-  publish-staging:
-    if: github.repository == 'lampb0y/openpilot' && github.ref == 'refs/heads/pre'
+  publish-test:
+    if: github.repository == 'lampb0y/openpilot' && github.ref == 'refs/heads/dev'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -155,7 +158,7 @@ jobs:
           name: prebuilt-${{ github.sha }}
           path: ${{ runner.temp }}/artifact
 
-      - name: Publish staging snapshot
+      - name: Publish test snapshot
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -166,7 +169,7 @@ jobs:
           version=$(sed -n 's/^#define SUNNYPILOT_VERSION "\([^"]*\)"$/\1/p' openpilot/sunnypilot/common/version.h)
           test -n "$version"
 
-          git init --initial-branch=staging
+          git init --initial-branch=test
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git config credential.helper ''
@@ -177,16 +180,15 @@ jobs:
             echo "::error::The release tree contains Git submodule entries"
             exit 1
           fi
-          git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (staging)
+          git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (test)
           date: $(date -u +%Y-%m-%dT%H:%M:%SZ)
-          pre commit: $GITHUB_SHA"
+          dev commit: $GITHUB_SHA"
 
-          refs=$(git ls-remote --refs origin refs/heads/pre refs/heads/staging)
-          pre=$(awk '$2 == "refs/heads/pre" { print $1 }' <<< "$refs")
-          staging=$(awk '$2 == "refs/heads/staging" { print $1 }' <<< "$refs")
-          if [[ "$pre" != "$GITHUB_SHA" ]]; then
-            echo "::notice::A newer pre commit superseded this build"
+          refs=$(git ls-remote --refs origin refs/heads/dev refs/heads/test)
+          dev=$(awk '$2 == "refs/heads/dev" { print $1 }' <<< "$refs")
+          previous_test=$(awk '$2 == "refs/heads/test" { print $1 }' <<< "$refs")
+          if [[ "$dev" != "$GITHUB_SHA" ]]; then
+            echo "::notice::A newer dev commit superseded this build"
             exit 0
           fi
-          test -n "$staging"
-          git push --force-with-lease="refs/heads/staging:$staging" origin HEAD:refs/heads/staging
+          git push --force-with-lease="refs/heads/test:$previous_test" origin HEAD:refs/heads/test
