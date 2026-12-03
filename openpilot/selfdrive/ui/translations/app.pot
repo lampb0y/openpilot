@@ -425,6 +425,10 @@ msgid "Drive Above {speed}"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Drive above {speed} to engage"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
 msgid "Drive to Calibrate"
 msgstr ""
 
@@ -1228,6 +1232,10 @@ msgstr ""
 msgid "Software"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Speed too low"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Standard"
 msgstr ""
@@ -1242,6 +1250,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Stay engaged while the driver is distracted."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steer Assist Unavailable Below {speed}"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
@@ -1262,6 +1274,10 @@ msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Steering Assist Temporarily Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Steering Temporarily Unavailable"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
@@ -1397,6 +1413,14 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "Turn-by-turn navigation with a route map. Set a destination from comma connect."
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Turning Left"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Turning Right"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
@@ -2064,6 +2088,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
 msgid "obtaining IP..."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "openpilot Canceled"
 msgstr ""
 
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
