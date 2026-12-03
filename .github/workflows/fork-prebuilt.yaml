@@ -1,14 +1,14 @@
-name: Fork dev prebuilt
+name: Fork pre-hunt prebuilt
 
 on:
   push:
-    branches: [dev]
+    branches: [pre-hunt]
 
 permissions:
   contents: read
 
 concurrency:
-  group: fork-prebuilt-dev
+  group: fork-prebuilt-pre-hunt
   cancel-in-progress: true
 
 env:
@@ -167,8 +167,8 @@ jobs:
           if-no-files-found: error
           compression-level: 0
 
-  publish-test:
-    if: github.repository == 'lampb0y/openpilot' && github.ref == 'refs/heads/dev'
+  publish-staging-hunt:
+    if: github.repository == 'lampb0y/openpilot' && github.ref == 'refs/heads/pre-hunt'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -180,7 +180,7 @@ jobs:
           name: prebuilt-${{ github.sha }}
           path: ${{ runner.temp }}/artifact
 
-      - name: Publish test snapshot
+      - name: Publish staging-hunt snapshot
         env:
           GH_TOKEN: ${{ github.token }}
           SUNNYLINK_OFFLINE_SHA: ${{ needs.build.outputs.offline_sha }}
@@ -192,7 +192,7 @@ jobs:
           version=$(sed -n 's/^#define SUNNYPILOT_VERSION "\([^"]*\)"$/\1/p' openpilot/sunnypilot/common/version.h)
           test -n "$version"
 
-          git init --initial-branch=test
+          git init --initial-branch=staging-hunt
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git config credential.helper ''
@@ -203,16 +203,16 @@ jobs:
             echo "::error::The release tree contains Git submodule entries"
             exit 1
           fi
-          git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (test)
+          git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (staging-hunt)
           date: $(date -u +%Y-%m-%dT%H:%M:%SZ)
-          dev commit: $GITHUB_SHA
+          pre-hunt commit: $GITHUB_SHA
           sunnylink offline commit: $SUNNYLINK_OFFLINE_SHA"
 
-          refs=$(git ls-remote --refs origin refs/heads/dev refs/heads/test)
-          dev=$(awk '$2 == "refs/heads/dev" { print $1 }' <<< "$refs")
-          previous_test=$(awk '$2 == "refs/heads/test" { print $1 }' <<< "$refs")
-          if [[ "$dev" != "$GITHUB_SHA" ]]; then
-            echo "::notice::A newer dev commit superseded this build"
+          refs=$(git ls-remote --refs origin refs/heads/pre-hunt refs/heads/staging-hunt)
+          source_sha=$(awk '$2 == "refs/heads/pre-hunt" { print $1 }' <<< "$refs")
+          previous_staging_hunt=$(awk '$2 == "refs/heads/staging-hunt" { print $1 }' <<< "$refs")
+          if [[ "$source_sha" != "$GITHUB_SHA" ]]; then
+            echo "::notice::A newer pre-hunt commit superseded this build"
             exit 0
           fi
-          git push --force-with-lease="refs/heads/test:$previous_test" origin HEAD:refs/heads/test
+          git push --force-with-lease="refs/heads/staging-hunt:$previous_staging_hunt" origin HEAD:refs/heads/staging-hunt
