@@ -4,6 +4,7 @@ import platform
 
 from opendbc.car.structs import car
 from openpilot.cereal import custom
+from openpilot.common.basedir import BASEDIR
 from openpilot.common.params import Params
 from openpilot.common.hardware import PC, COMMA_HARDWARE, HARDWARE
 from openpilot.system.manager.process import PythonProcess, NativeProcess, DaemonProcess
@@ -203,7 +204,8 @@ if os.path.exists("../../third_party/copyparty/copyparty-sfx.py"):
 if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sunnyconf", "daemon", "main.py")):
   procs.append(PythonProcess("sunnyconf", "openpilot.sunnypilot.sunnyconf_launcher", always_run))
 
-if HARDWARE.get_device_type() == "mici":
+offline_html = os.path.join(BASEDIR, "openpilot", "sunnypilot", "sunnylink", "SunnyLink-Offline.html")
+if HARDWARE.get_device_type() == "mici" and os.path.isfile(offline_html):
   procs.append(PythonProcess("sunnylink_offline", "openpilot.sunnypilot.sunnylink.offline_web", always_run))
 
 managed_processes = {p.name: p for p in procs}

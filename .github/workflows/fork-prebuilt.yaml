@@ -17,12 +17,33 @@ env:
 jobs:
   build:
     runs-on: ubuntu-24.04-arm
+    outputs:
+      offline_sha: ${{ steps.offline.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
           submodules: recursive
           persist-credentials: false
+      - name: Download and verify SunnyLink offline release
+        id: offline
+        shell: bash
+        run: |
+          repository=lampb0y/sunnylink-frontend
+          api="https://api.github.com/repos/$repository"
+          asset=SunnyLink-Offline.html
+          sha=$(curl -fsSL --retry 3 "$api/git/ref/heads/offline" | jq -er '.object.sha | select(test("^[0-9a-f]{40}$"))')
+          tag="offline-$sha"
+          release=$(curl -fsSL --retry 3 "$api/releases/tags/$tag")
+          digest=$(jq -er --arg tag "$tag" --arg asset "$asset" '
+            select(.tag_name == $tag and .draft == false) | .assets[]
+            | select(.name == $asset and .state == "uploaded") | .digest
+            | select(test("^sha256:[0-9a-f]{64}$"))
+          ' <<< "$release")
+          curl -fsSL --retry 3 "https://github.com/$repository/releases/download/$tag/$asset" -o "$RUNNER_TEMP/$asset"
+          printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/$asset" | sha256sum --check
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
       - run: ./lfs.py pull --exclude=''
 
       - name: Import the AGNOS system image this commit pins
@@ -125,7 +146,8 @@ jobs:
           test -f "$BUILD_DIR/prebuilt"
           test -s "$BUILD_DIR/openpilot/sunnyconf/daemon/main.py"
           offline_dir=openpilot/sunnypilot/sunnylink
-          cmp "$offline_dir/SunnyLink-Offline.html" "$BUILD_DIR/$offline_dir/SunnyLink-Offline.html"
+          install -m 0644 "$RUNNER_TEMP/SunnyLink-Offline.html" "$BUILD_DIR/$offline_dir/SunnyLink-Offline.html"
+          cmp "$RUNNER_TEMP/SunnyLink-Offline.html" "$BUILD_DIR/$offline_dir/SunnyLink-Offline.html"
           test -s "$BUILD_DIR/$offline_dir/offline_web.py"
           font=openpilot/selfdrive/assets/fonts/NotoSansCJKsc-Regular.otf
           cmp "$font" "$BUILD_DIR/$font"
@@ -161,6 +183,7 @@ jobs:
       - name: Publish test snapshot
         env:
           GH_TOKEN: ${{ github.token }}
+          SUNNYLINK_OFFLINE_SHA: ${{ needs.build.outputs.offline_sha }}
         run: |
           release_dir=$(mktemp -d)
           tar -xzf "$RUNNER_TEMP/artifact/prebuilt.tar.gz" -C "$release_dir"
@@ -182,7 +205,8 @@ jobs:
           fi
           git commit -m "sunnypilot v$version" -m "version: sunnypilot v$version (test)
           date: $(date -u +%Y-%m-%dT%H:%M:%SZ)
-          dev commit: $GITHUB_SHA"
+          dev commit: $GITHUB_SHA
+          sunnylink offline commit: $SUNNYLINK_OFFLINE_SHA"
 
           refs=$(git ls-remote --refs origin refs/heads/dev refs/heads/test)
           dev=$(awk '$2 == "refs/heads/dev" { print $1 }' <<< "$refs")
