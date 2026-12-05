@@ -190,6 +190,10 @@ msgstr "继续之前，请确认以下事项："
 msgid "Begin Training"
 msgstr "开始培训"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Bookmark Saved"
+msgstr "书签已保存"
+
 #: openpilot/selfdrive/ui/widgets/pairing_dialog.py
 msgid "Bookmark connect.comma.ai to your home screen to use it like an app"
 msgstr "将 connect.comma.ai 添加到主屏幕，像应用一样使用"
@@ -979,6 +983,10 @@ msgid "Pair your device with comma connect (connect.comma.ai) and claim your com
 msgstr "将设备与 comma connect（connect.comma.ai）配对，领取您的 comma prime 优惠。"
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Parking Brake Engaged"
+msgstr "驻车制动已启用"
+
+#: openpilot/selfdrive/selfdrived/events.py
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Pay Attention"
 msgstr "请集中注意力"
@@ -986,6 +994,10 @@ msgstr "请集中注意力"
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Pay Attention to Engage"
 msgstr "请集中注意力后再启用"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Pedal Pressed"
+msgstr "踏板已踩下"
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Perform Lane Change"
@@ -1018,6 +1030,10 @@ msgstr "使用巡航控制的 + 或 − 按钮调整左上角显示的最高速�
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume"
 msgstr "请按 RES 恢复"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Resume to Exit Brake Hold"
+msgstr "按恢复键解除驻车保持"
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume to Exit Standstill"
@@ -1114,6 +1130,10 @@ msgstr "法规"
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Relaxed"
 msgstr "从容"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Release Brake to Engage"
+msgstr "松开刹车以启用"
 
 #: openpilot/selfdrive/ui/widgets/prime.py
 msgid "Remote access"
@@ -1779,6 +1799,10 @@ msgstr "comma prime"
 msgid "connect"
 msgstr "连接"
 
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "connect lets you review recent driving footage and bookmark events."
+msgstr "可在 Connect 查看近期行车录像和书签事件。"
+
 #: openpilot/system/ui/mici_setup.py
 msgid ""
 "connect to\n"
@@ -1990,6 +2014,10 @@ msgstr "正在获取…"
 msgid "finalizing update..."
 msgstr "正在完成更新..."
 
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "finish setup"
+msgstr "完成设置"
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
 msgid "firehose"
 msgstr "数据共享"
@@ -2200,6 +2228,12 @@ msgstr "配对"
 msgid "pair to connect"
 msgstr "配对设备"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid ""
+"pair to connect\n"
+"to view"
+msgstr "配对后在 Connect 查看"
+
 #: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
 msgid "pair with sunnylink"
 msgstr "配对 sunnylink"
@@ -2294,6 +2328,10 @@ msgstr "查看使用教程"
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "right"
 msgstr "右"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "scan QR code or visit connect.comma.ai"
+msgstr "扫描二维码或访问 connect.comma.ai"
 
 #: openpilot/selfdrive/ui/mici/widgets/dialog.py
 msgid "scroll for details"
