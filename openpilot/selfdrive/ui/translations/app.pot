@@ -184,6 +184,10 @@ msgstr ""
 msgid "Begin Training"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Bookmark Saved"
+msgstr ""
+
 #: openpilot/selfdrive/ui/widgets/pairing_dialog.py
 msgid "Bookmark connect.comma.ai to your home screen to use it like an app"
 msgstr ""
@@ -946,12 +950,20 @@ msgid "Pair your device with comma connect (connect.comma.ai) and claim your com
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Parking Brake Engaged"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Pay Attention"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Pay Attention to Engage"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Pedal Pressed"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
@@ -984,6 +996,10 @@ msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Resume to Exit Brake Hold"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
@@ -1078,6 +1094,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Relaxed"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Release Brake to Engage"
 msgstr ""
 
 #: openpilot/selfdrive/ui/widgets/prime.py
@@ -1730,6 +1750,10 @@ msgstr ""
 msgid "connect"
 msgstr ""
 
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "connect lets you review recent driving footage and bookmark events."
+msgstr ""
+
 #: openpilot/system/ui/mici_setup.py
 msgid ""
 "connect to\n"
@@ -1931,6 +1955,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "finalizing update..."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "finish setup"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/settings.py
@@ -2139,6 +2167,12 @@ msgstr ""
 msgid "pair to connect"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid ""
+"pair to connect\n"
+"to view"
+msgstr ""
+
 #: openpilot/selfdrive/ui/sunnypilot/mici/widgets/sunnylink_pairing_dialog.py
 msgid "pair with sunnylink"
 msgstr ""
@@ -2230,6 +2264,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "right"
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "scan QR code or visit connect.comma.ai"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/widgets/dialog.py
