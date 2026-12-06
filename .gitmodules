@@ -23,4 +23,4 @@
 
 [submodule "sunnyconf"]
 	path = openpilot/sunnyconf
-	url = https://github.com/Falseclock/sunnyconf.git
+	url = https://github.com/lampb0y/sunnyconf.git
