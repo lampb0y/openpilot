@@ -94,6 +94,10 @@ msgstr ""
 msgid "ADD"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "AEB: Risk of Collision"
+msgstr ""
+
 #: openpilot/system/ui/widgets/network.py
 msgid "APN Setting"
 msgstr ""
@@ -106,12 +110,20 @@ msgstr ""
 msgid "Acknowledge Excessive Actuation"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Adaptive Cruise Disabled"
+msgstr ""
+
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
 msgid "Adds a gentle nudge toward lane center on top of the model's own steering, stronger when lane lines are clear. Yields around obstacles. Not available with the Default model."
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Adjust the Max Speed"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Adjusting to {speed} {unit} speed limit"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
@@ -155,11 +167,23 @@ msgid "Are you sure you want to uninstall?"
 msgstr ""
 
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Auto adjusting to last speed limit"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Auto adjusting to speed limit"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Automatic Lane Centering is OFF"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Avoid construction barriers, cones, or pedestrians."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "BRAKE!"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
@@ -194,6 +218,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Both steering and distance to the lead car will be managed by openpilot until the brake pedal is pressed to disengage."
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Brake Hold Active"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
@@ -245,7 +273,15 @@ msgid "Cancel"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Cancel Pressed"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
 msgid "Car Detected in Blindspot"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Car Not Ready"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
@@ -332,6 +368,26 @@ msgstr ""
 msgid "Control the car with a joystick for debugging."
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Controls Mismatch"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Controls Mismatch: Lateral"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise Canceled"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise Is Off"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise was on at startup"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "Current Version"
 msgstr ""
@@ -384,6 +440,10 @@ msgstr ""
 msgid "Device overheated. The system is cooling down before starting. Current internal component temperature: %1."
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Disable your car's stock LKAS to engage"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Disengage on Accelerator Pedal"
 msgstr ""
@@ -418,6 +478,11 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "Dongle ID"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Door Open"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
@@ -457,6 +522,10 @@ msgstr ""
 msgid "Driving Personality"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Driving Personality: {personality}"
+msgstr ""
+
 #: openpilot/system/ui/widgets/network.py
 msgid "EDIT"
 msgstr ""
@@ -473,6 +542,18 @@ msgstr ""
 msgid "Early Access: Become a sunnypilot Sponsor"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Electronic Stability Control Active"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Electronic Stability Control Disabled"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Emergency Braking: Risk of Collision"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
 msgid "Enable"
 msgstr ""
@@ -481,8 +562,16 @@ msgstr ""
 msgid "Enable ADB"
 msgstr ""
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "Enable Adaptive Cruise to Engage"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Enable Lane Departure Warnings"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "Enable Main Switch to Engage"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
@@ -509,6 +598,10 @@ msgstr ""
 msgid ""
 "Enable to use sunnypilot driver assistance.\n"
 "Disable to use your car's stock driver assistance."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Enable your car's LKAS to engage"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
@@ -553,6 +646,10 @@ msgstr ""
 
 #: openpilot/selfdrive/selfdrived/alerts_offroad.json
 msgid "Excessive %1 actuation. This was detected on your last drive. Please visit https://community.sunnypilot.ai/ and share your device's Dongle ID for troubleshooting."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Excessive Actuation"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
@@ -628,6 +725,11 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/sidebar.py
 msgid "GOOD"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Gear not D"
 msgstr ""
 
 #: openpilot/selfdrive/ui/widgets/pairing_dialog.py
@@ -730,6 +832,10 @@ msgstr ""
 msgid "Install Update"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Invalid LKAS setting"
+msgstr ""
+
 #: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
 msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
 msgstr ""
@@ -760,6 +866,10 @@ msgstr ""
 
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Lane Change Unavailable: Road Edge"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Lane Departure Detected"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
@@ -825,6 +935,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
 msgid "Metered prevents large uploads on this Wi-Fi connection. Default uses the network's detected setting."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Model uncertain at this speed"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
@@ -994,6 +1108,14 @@ msgstr ""
 msgid "Press + or - on your cruise control inputs to adjust the max speed shown in the upper left corner."
 msgstr ""
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Press + to confirm speed limit"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Press - to confirm speed limit"
+msgstr ""
+
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume"
 msgstr ""
@@ -1004,6 +1126,10 @@ msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume to Exit Standstill"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Set to Engage"
 msgstr ""
 
 #: openpilot/system/ui/widgets/network.py
@@ -1164,6 +1290,10 @@ msgstr ""
 msgid "Review the rules, features, and limitations of sunnypilot"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Risk of Collision"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "Run lateral maneuvers for testing steering control."
 msgstr ""
@@ -1196,6 +1326,11 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Seatbelt Unlatched"
+msgstr ""
+
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "See other cars during a lane change."
 msgstr ""
@@ -1224,6 +1359,10 @@ msgstr ""
 msgid "Set"
 msgstr ""
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Set speed changed"
+msgstr ""
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
 msgid "Set the access point name required by your cellular carrier. Leave blank for automatic configuration."
 msgstr ""
@@ -1240,6 +1379,10 @@ msgstr ""
 msgid "Show touch locations and the UI frame rate."
 msgstr ""
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Slow down to engage"
+msgstr ""
+
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Smart/Adaptive Cruise Control: OFF"
 msgstr ""
@@ -1250,6 +1393,14 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Software"
+msgstr ""
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Speed Limit Assist: set to {speed} {unit} to engage"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Speed Too High"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
@@ -1297,13 +1448,29 @@ msgid "Steering Assist Temporarily Unavailable"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Steering Pressed"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
 msgid "Steering Temporarily Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Stock AEB: Risk of Collision"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Stock LKAS: Lane Departure Detected"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
 msgid ""
 "SunnyConf\n"
 "pairing code"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Switch to Traffic-Aware Cruise Control to engage"
 msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
@@ -1409,6 +1576,10 @@ msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "To read more about openpilot, visit github.com/commaai/openpilot and join the community at discord.comma.ai."
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Toggle stock LKAS on or off to engage"
 msgstr ""
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
@@ -1521,6 +1692,10 @@ msgstr ""
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Vehicle Sensors Invalid"
+msgstr ""
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Vehicle Steering Time Limit"
 msgstr ""
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py

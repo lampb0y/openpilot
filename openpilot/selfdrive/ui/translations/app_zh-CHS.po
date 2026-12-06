@@ -96,6 +96,10 @@ msgstr "ADB（Android 调试桥）支持通过 USB 或网络连接设备。详�
 msgid "ADD"
 msgstr "添加"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "AEB: Risk of Collision"
+msgstr "自动紧急制动：有碰撞风险"
+
 #: openpilot/system/ui/widgets/network.py
 msgid "APN Setting"
 msgstr "APN 设置"
@@ -108,6 +112,10 @@ msgstr "使用 SSH 公钥远程访问设备。"
 msgid "Acknowledge Excessive Actuation"
 msgstr "确认过度作动"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Adaptive Cruise Disabled"
+msgstr "自适应巡航已停用"
+
 #: openpilot/selfdrive/ui/sunnypilot/mici/layouts/models.py
 msgid "Adds a gentle nudge toward lane center on top of the model's own steering, stronger when lane lines are clear. Yields around obstacles. Not available with the Default model."
 msgstr ""
@@ -119,6 +127,10 @@ msgstr ""
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Adjust the Max Speed"
 msgstr "调整最高速度"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Adjusting to {speed} {unit} speed limit"
+msgstr "正在调整至限速 {speed} {unit}"
 
 #: openpilot/system/ui/widgets/network.py
 msgid "Advanced"
@@ -161,12 +173,24 @@ msgid "Are you sure you want to uninstall?"
 msgstr "确定要卸载吗？"
 
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Auto adjusting to last speed limit"
+msgstr "正在按上一限速自动调整"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Auto adjusting to speed limit"
+msgstr "正在按限速自动调整"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Automatic Lane Centering is OFF"
 msgstr "车道居中辅助已关闭"
 
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Avoid construction barriers, cones, or pedestrians."
 msgstr "避开施工护栏、锥桶或行人。"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "BRAKE!"
+msgstr "立即制动！"
 
 #: openpilot/selfdrive/ui/layouts/onboarding.py
 #: openpilot/selfdrive/ui/layouts/training_guide.py
@@ -201,6 +225,10 @@ msgstr "将 connect.comma.ai 添加到主屏幕，像应用一样使用"
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "Both steering and distance to the lead car will be managed by openpilot until the brake pedal is pressed to disengage."
 msgstr "openpilot 将辅助转向并控制与前车的距离，踩下制动踏板即可退出。"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Brake Hold Active"
+msgstr "驻车保持已生效"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "CHANGE"
@@ -251,8 +279,16 @@ msgid "Cancel"
 msgstr "取消"
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Cancel Pressed"
+msgstr "已按下取消键"
+
+#: openpilot/selfdrive/selfdrived/events.py
 msgid "Car Detected in Blindspot"
 msgstr "盲区有车"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Car Not Ready"
+msgstr "车辆未就绪"
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Car in Blindspot"
@@ -338,6 +374,26 @@ msgstr "请连接互联网。sunnypilot 需要联网检查更新后才能自动�
 msgid "Control the car with a joystick for debugging."
 msgstr "使用摇杆控制车辆以进行调试。"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Controls Mismatch"
+msgstr "控制状态不一致"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Controls Mismatch: Lateral"
+msgstr "横向控制状态不一致"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise Canceled"
+msgstr "巡航已取消"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise Is Off"
+msgstr "巡航未开启"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Cruise was on at startup"
+msgstr "启动时巡航处于开启状态"
+
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "Current Version"
 msgstr "当前版本"
@@ -390,6 +446,10 @@ msgstr "设备未注册。设备无法在 comma.ai 注册，因而无法连接 c
 msgid "Device overheated. The system is cooling down before starting. Current internal component temperature: %1."
 msgstr "设备过热。系统将在冷却后启动。当前内部部件温度：%1。"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Disable your car's stock LKAS to engage"
+msgstr "关闭原车车道保持后启用"
+
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Disengage on Accelerator Pedal"
 msgstr "踩下加速踏板时脱离"
@@ -425,6 +485,11 @@ msgstr "分心驾驶"
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "Dongle ID"
 msgstr "设备 ID"
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Door Open"
+msgstr "车门未关"
 
 #: openpilot/selfdrive/ui/layouts/settings/software.py
 msgid "Download"
@@ -463,6 +528,10 @@ msgstr "驾驶员无响应"
 msgid "Driving Personality"
 msgstr "驾驶风格"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Driving Personality: {personality}"
+msgstr "驾驶风格：{personality}"
+
 #: openpilot/system/ui/widgets/network.py
 msgid "EDIT"
 msgstr "编辑"
@@ -479,6 +548,18 @@ msgstr "ETH"
 msgid "Early Access: Become a sunnypilot Sponsor"
 msgstr "抢先体验：成为 sunnypilot 赞助者"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Electronic Stability Control Active"
+msgstr "车身稳定控制已介入"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Electronic Stability Control Disabled"
+msgstr "车身稳定控制已关闭"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Emergency Braking: Risk of Collision"
+msgstr "紧急制动：有碰撞风险"
+
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
 msgid "Enable"
 msgstr "启用"
@@ -487,9 +568,17 @@ msgstr "启用"
 msgid "Enable ADB"
 msgstr "启用 ADB"
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "Enable Adaptive Cruise to Engage"
+msgstr "开启自适应巡航后启用"
+
 #: openpilot/selfdrive/ui/layouts/settings/toggles.py
 msgid "Enable Lane Departure Warnings"
 msgstr "启用车道偏离警示"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events_base.py
+msgid "Enable Main Switch to Engage"
+msgstr "打开巡航主开关后启用"
 
 #: openpilot/system/ui/widgets/network.py
 msgid "Enable Roaming"
@@ -518,6 +607,10 @@ msgid ""
 msgstr ""
 "启用后使用 sunnypilot 驾驶辅助。\n"
 "关闭后使用车辆原厂驾驶辅助。"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Enable your car's LKAS to engage"
+msgstr "开启原车车道保持后启用"
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "Enabling this will switch to openpilot longitudinal control."
@@ -562,6 +655,10 @@ msgstr "错误"
 #: openpilot/selfdrive/selfdrived/alerts_offroad.json
 msgid "Excessive %1 actuation. This was detected on your last drive. Please visit https://community.sunnypilot.ai/ and share your device's Dongle ID for troubleshooting."
 msgstr "%1控制量过大。上次行程中检测到此情况。请前往 https://community.sunnypilot.ai/ 并提供设备的 Dongle ID 以便排查。"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Excessive Actuation"
+msgstr "控制指令超限"
 
 #: openpilot/system/ui/widgets/network.py
 msgid "FORGETTING..."
@@ -651,6 +748,11 @@ msgstr "要忘记 Wi‑Fi 网络“{}”吗？"
 #: openpilot/selfdrive/ui/layouts/sidebar.py
 msgid "GOOD"
 msgstr "良好"
+
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Gear not D"
+msgstr "挡位不在 D 挡"
 
 #: openpilot/selfdrive/ui/widgets/pairing_dialog.py
 msgid "Go to https://connect.comma.ai on your phone"
@@ -752,6 +854,10 @@ msgstr "初始最高速度"
 msgid "Install Update"
 msgstr "安装更新"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Invalid LKAS setting"
+msgstr "车道保持设置不正确"
+
 #: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
 msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
 msgstr "如有问题，请访问社区论坛 https://community.sunnypilot.ai 并联系版主"
@@ -783,6 +889,10 @@ msgstr "LTE"
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Lane Change Unavailable: Road Edge"
 msgstr "检测到道路边缘，无法变道"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Lane Departure Detected"
+msgstr "车道偏离"
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
 msgid "Lateral Maneuver Mode"
@@ -853,6 +963,10 @@ msgid "Metered prevents large uploads on this Wi-Fi connection. Default uses the
 msgstr ""
 "按流量计费时，此 Wi-Fi 网络会限制大量数据上传。\n"
 "默认模式使用自动识别的网络设置。"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Model uncertain at this speed"
+msgstr "模型在当前车速下判断不确定"
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/driving.py
 msgid "Monitor the driver even when sunnypilot is not engaged."
@@ -1027,6 +1141,14 @@ msgstr "关机"
 msgid "Press + or - on your cruise control inputs to adjust the max speed shown in the upper left corner."
 msgstr "使用巡航控制的 + 或 − 按钮调整左上角显示的最高速度。"
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Press + to confirm speed limit"
+msgstr "按 + 确认限速"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Press - to confirm speed limit"
+msgstr "按 - 确认限速"
+
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume"
 msgstr "请按 RES 恢复"
@@ -1038,6 +1160,10 @@ msgstr "按恢复键解除驻车保持"
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Press Resume to Exit Standstill"
 msgstr "请按 RES 恢复行驶"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Press Set to Engage"
+msgstr "按 SET 键启用"
 
 #: openpilot/system/ui/widgets/network.py
 msgid "Prevent large data uploads when on a metered Wi-Fi connection"
@@ -1199,6 +1325,10 @@ msgstr "查看训练指南"
 msgid "Review the rules, features, and limitations of sunnypilot"
 msgstr "了解 sunnypilot 的使用要求、功能和限制"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Risk of Collision"
+msgstr "有碰撞风险"
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "Run lateral maneuvers for testing steering control."
 msgstr "测试车辆的转向控制。"
@@ -1231,6 +1361,11 @@ msgstr "正在扫描 Wi‑Fi 网络…"
 msgid "Search"
 msgstr "搜索"
 
+#: openpilot/selfdrive/selfdrived/events.py
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Seatbelt Unlatched"
+msgstr "未系安全带"
+
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "See other cars during a lane change."
 msgstr "在变道时识别其他车辆。"
@@ -1259,6 +1394,10 @@ msgstr "序列号"
 msgid "Set"
 msgstr "已设置"
 
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Set speed changed"
+msgstr "设定速度已更改"
+
 #: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
 msgid "Set the access point name required by your cellular carrier. Leave blank for automatic configuration."
 msgstr "填写运营商要求的接入点名称。留空时自动配置。"
@@ -1275,6 +1414,10 @@ msgstr "与 comma 分享数据有助于改进 openpilot 和 sunnypilot。"
 msgid "Show touch locations and the UI frame rate."
 msgstr "显示触摸位置和界面帧率。"
 
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Slow down to engage"
+msgstr "减速后启用"
+
 #: openpilot/sunnypilot/selfdrive/selfdrived/events.py
 msgid "Smart/Adaptive Cruise Control: OFF"
 msgstr "智能／自适应巡航已关闭"
@@ -1286,6 +1429,14 @@ msgstr "延后更新"
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Software"
 msgstr "软件"
+
+#: openpilot/sunnypilot/selfdrive/selfdrived/events.py
+msgid "Speed Limit Assist: set to {speed} {unit} to engage"
+msgstr "限速辅助：设为 {speed} {unit} 后启用"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Speed Too High"
+msgstr "车速过高"
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Speed too low"
@@ -1336,8 +1487,20 @@ msgid "Steering Assist Temporarily Unavailable"
 msgstr "转向辅助暂时不可用"
 
 #: openpilot/selfdrive/selfdrived/events.py
+msgid "Steering Pressed"
+msgstr "驾驶员正在转向"
+
+#: openpilot/selfdrive/selfdrived/events.py
 msgid "Steering Temporarily Unavailable"
 msgstr "转向辅助暂不可用"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Stock AEB: Risk of Collision"
+msgstr "原车自动紧急制动：有碰撞风险"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Stock LKAS: Lane Departure Detected"
+msgstr "原车车道保持检测到偏离"
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
 msgid ""
@@ -1346,6 +1509,10 @@ msgid ""
 msgstr ""
 "SunnyConf\n"
 "配对码"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Switch to Traffic-Aware Cruise Control to engage"
+msgstr "切换到交通感知巡航后启用"
 
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "System Initializing"
@@ -1451,6 +1618,10 @@ msgstr "这意味着你必须参与驾驶，openpilot 仅提供辅助。"
 #: openpilot/selfdrive/ui/layouts/training_guide.py
 msgid "To read more about openpilot, visit github.com/commaai/openpilot and join the community at discord.comma.ai."
 msgstr "前往 github.com/commaai/openpilot 了解更多信息，并加入 discord.comma.ai 的社区。"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Toggle stock LKAS on or off to engage"
+msgstr "切换原车车道保持开关后启用"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Toggles"
@@ -1565,6 +1736,10 @@ msgstr "正在校准车辆传感器"
 #: openpilot/selfdrive/selfdrived/events.py
 msgid "Vehicle Sensors Invalid"
 msgstr "车辆传感器异常"
+
+#: openpilot/selfdrive/selfdrived/events.py
+msgid "Vehicle Steering Time Limit"
+msgstr "车辆转向辅助时限已到"
 
 #: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
 msgid "WARNING: alpha longitudinal control may disable Automatic Emergency Braking (AEB)"
