@@ -198,19 +198,19 @@ def longitudinal_maneuver_alert(CP: car.CarParams, CS: car.CarState, sm: messagi
 
 
 def personality_changed_alert(CP: car.CarParams, CS: car.CarState, sm: messaging.SubMaster, metric: bool, soft_disable_time: int, personality) -> Alert:
-  personality = str(personality).title()
-  return NormalPermanentAlert(f"Driving Personality: {personality}", duration=1.5)
+  personality = tr(str(personality).title())
+  return NormalPermanentAlert(tr("Driving Personality: {personality}").format(personality=personality), duration=1.5)
 
 
 def invalid_lkas_setting_alert(CP: car.CarParams, CS: car.CarState, sm: messaging.SubMaster, metric: bool, soft_disable_time: int, personality) -> Alert:
-  text = "Toggle stock LKAS on or off to engage"
+  text = tr_noop("Toggle stock LKAS on or off to engage")
   if CP.brand == "tesla":
-    text = "Switch to Traffic-Aware Cruise Control to engage"
+    text = tr_noop("Switch to Traffic-Aware Cruise Control to engage")
   elif CP.brand == "mazda":
-    text = "Enable your car's LKAS to engage"
+    text = tr_noop("Enable your car's LKAS to engage")
   elif CP.brand == "nissan":
-    text = "Disable your car's stock LKAS to engage"
-  return NormalPermanentAlert("Invalid LKAS setting", text)
+    text = tr_noop("Disable your car's stock LKAS to engage")
+  return NormalPermanentAlert(tr_noop("Invalid LKAS setting"), text)
 
 
 
@@ -281,7 +281,7 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
 
   EventName.invalidLkasSetting: {
     ET.PERMANENT: invalid_lkas_setting_alert,
-    ET.NO_ENTRY: NoEntryAlert("Invalid LKAS setting"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Invalid LKAS setting")),
   },
 
   EventName.cruiseMismatch: {
@@ -299,37 +299,37 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
 
   EventName.aeb: {
     ET.PERMANENT: Alert(
-      "BRAKE!",
-      "Emergency Braking: Risk of Collision",
+      tr_noop("BRAKE!"),
+      tr_noop("Emergency Braking: Risk of Collision"),
       AlertStatus.critical, AlertSize.full,
       Priority.HIGHEST, VisualAlert.fcw, AudibleAlert.none, 2.),
-    ET.NO_ENTRY: NoEntryAlert("AEB: Risk of Collision"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("AEB: Risk of Collision")),
   },
 
   EventName.stockAeb: {
     ET.PERMANENT: Alert(
-      "BRAKE!",
-      "Stock AEB: Risk of Collision",
+      tr_noop("BRAKE!"),
+      tr_noop("Stock AEB: Risk of Collision"),
       AlertStatus.critical, AlertSize.full,
       Priority.HIGHEST, VisualAlert.fcw, AudibleAlert.none, 2.),
-    ET.NO_ENTRY: NoEntryAlert("Stock AEB: Risk of Collision"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Stock AEB: Risk of Collision")),
   },
 
   EventName.stockLkas: {
-    ET.NO_ENTRY: NoEntryAlert("Stock LKAS: Lane Departure Detected"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Stock LKAS: Lane Departure Detected")),
   },
 
   EventName.fcw: {
     ET.PERMANENT: Alert(
-      "BRAKE!",
-      "Risk of Collision",
+      tr_noop("BRAKE!"),
+      tr_noop("Risk of Collision"),
       AlertStatus.critical, AlertSize.full,
       Priority.HIGHEST, VisualAlert.fcw, AudibleAlert.warningSoft, 2.),
   },
 
   EventName.ldw: {
     ET.PERMANENT: Alert(
-      "Lane Departure Detected",
+      tr_noop("Lane Departure Detected"),
       "",
       AlertStatus.userPrompt, AlertSize.small,
       Priority.LOW, VisualAlert.ldw, AudibleAlert.prompt, 3.),
@@ -507,15 +507,15 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
 
   EventName.startupCruiseCanceled: {
     ET.PERMANENT: Alert(
-      "Cruise Canceled",
-      "Cruise was on at startup",
+      tr_noop("Cruise Canceled"),
+      tr_noop("Cruise was on at startup"),
       AlertStatus.normal, AlertSize.mid,
       Priority.MID, VisualAlert.none, AudibleAlert.disengage, 3.),
   },
 
   EventName.buttonCancel: {
     ET.USER_DISABLE: EngagementAlert(AudibleAlert.disengage),
-    ET.NO_ENTRY: NoEntryAlert("Cancel Pressed"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Cancel Pressed")),
   },
 
   EventName.brakeHold: {
@@ -539,7 +539,7 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
 
   EventName.steerDisengage: {
     ET.USER_DISABLE: EngagementAlert(AudibleAlert.disengage),
-    ET.NO_ENTRY: NoEntryAlert("Steering Pressed"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Steering Pressed")),
   },
 
   EventName.preEnableStandstill: {
@@ -572,16 +572,16 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.resumeBlocked: {
-    ET.NO_ENTRY: NoEntryAlert("Press Set to Engage"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Press Set to Engage")),
   },
 
   EventName.carNotReady: {
-    ET.NO_ENTRY: NoEntryAlert("Car Not Ready"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Car Not Ready")),
   },
 
   EventName.wrongCruiseMode: {
     ET.USER_DISABLE: EngagementAlert(AudibleAlert.disengage),
-    ET.NO_ENTRY: NoEntryAlert("Adaptive Cruise Disabled"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Adaptive Cruise Disabled")),
   },
 
   EventName.steerTempUnavailable: {
@@ -590,8 +590,8 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.steerTimeLimit: {
-    ET.SOFT_DISABLE: soft_disable_alert("Vehicle Steering Time Limit"),
-    ET.NO_ENTRY: NoEntryAlert("Vehicle Steering Time Limit"),
+    ET.SOFT_DISABLE: soft_disable_alert(tr_noop("Vehicle Steering Time Limit")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Vehicle Steering Time Limit")),
   },
 
   EventName.outOfSpace: {
@@ -618,8 +618,8 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.excessiveActuation: {
-    ET.SOFT_DISABLE: soft_disable_alert("Excessive Actuation"),
-    ET.NO_ENTRY: NoEntryAlert("Excessive Actuation"),
+    ET.SOFT_DISABLE: soft_disable_alert(tr_noop("Excessive Actuation")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Excessive Actuation")),
   },
 
   EventName.overheat: {
@@ -629,8 +629,8 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.wrongGear: {
-    ET.SOFT_DISABLE: user_soft_disable_alert("Gear not D"),
-    ET.NO_ENTRY: NoEntryAlert("Gear not D"),
+    ET.SOFT_DISABLE: user_soft_disable_alert(tr_noop("Gear not D")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Gear not D")),
   },
 
   # This alert is thrown when the calibration angles are outside of the acceptable range.
@@ -657,18 +657,18 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.doorOpen: {
-    ET.SOFT_DISABLE: user_soft_disable_alert("Door Open"),
-    ET.NO_ENTRY: NoEntryAlert("Door Open"),
+    ET.SOFT_DISABLE: user_soft_disable_alert(tr_noop("Door Open")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Door Open")),
   },
 
   EventName.seatbeltNotLatched: {
-    ET.SOFT_DISABLE: user_soft_disable_alert("Seatbelt Unlatched"),
-    ET.NO_ENTRY: NoEntryAlert("Seatbelt Unlatched"),
+    ET.SOFT_DISABLE: user_soft_disable_alert(tr_noop("Seatbelt Unlatched")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Seatbelt Unlatched")),
   },
 
   EventName.espDisabled: {
-    ET.SOFT_DISABLE: soft_disable_alert("Electronic Stability Control Disabled"),
-    ET.NO_ENTRY: NoEntryAlert("Electronic Stability Control Disabled"),
+    ET.SOFT_DISABLE: soft_disable_alert(tr_noop("Electronic Stability Control Disabled")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Electronic Stability Control Disabled")),
   },
 
   # Different openpilot services communicate between each other at a certain
@@ -737,13 +737,13 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   },
 
   EventName.espActive: {
-    ET.SOFT_DISABLE: soft_disable_alert("Electronic Stability Control Active"),
-    ET.NO_ENTRY: NoEntryAlert("Electronic Stability Control Active"),
+    ET.SOFT_DISABLE: soft_disable_alert(tr_noop("Electronic Stability Control Active")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Electronic Stability Control Active")),
   },
 
   EventName.controlsMismatch: {
-    ET.IMMEDIATE_DISABLE: ImmediateDisableAlert("Controls Mismatch"),
-    ET.NO_ENTRY: NoEntryAlert("Controls Mismatch"),
+    ET.IMMEDIATE_DISABLE: ImmediateDisableAlert(tr_noop("Controls Mismatch")),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Controls Mismatch")),
   },
 
   # This alert can be thrown for the following reasons:
@@ -789,7 +789,7 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   # On cars that use stock ACC the car can decide to cancel ACC for various reasons.
   # When this happens we can no long control the car so the user needs to be warned immediately.
   EventName.cruiseDisabled: {
-    ET.IMMEDIATE_DISABLE: ImmediateDisableAlert("Cruise Is Off"),
+    ET.IMMEDIATE_DISABLE: ImmediateDisableAlert(tr_noop("Cruise Is Off")),
   },
 
   # When the relay in the harness box opens the CAN bus between the LKAS camera
@@ -813,11 +813,11 @@ EVENTS: dict[int, dict[str, Alert | AlertCallbackType]] = {
   # When the car is driving faster than most cars in the training data, the model outputs can be unpredictable.
   EventName.speedTooHigh: {
     ET.WARNING: Alert(
-      "Speed Too High",
-      "Model uncertain at this speed",
+      tr_noop("Speed Too High"),
+      tr_noop("Model uncertain at this speed"),
       AlertStatus.userPrompt, AlertSize.mid,
       Priority.HIGH, VisualAlert.steerRequired, AudibleAlert.promptRepeat, 4.),
-    ET.NO_ENTRY: NoEntryAlert("Slow down to engage"),
+    ET.NO_ENTRY: NoEntryAlert(tr_noop("Slow down to engage")),
   },
 
   EventName.vehicleSensorsInvalid: {
